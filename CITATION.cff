@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use these data or this record, please cite the paper (preferred citation) and this archived release."
+title: "Process as Punishment — open record, data and review reports"
+type: dataset
+authors:
+  - family-names: Dey
+    given-names: Robin
+    orcid: "https://orcid.org/0009-0008-5169-2461"
+    affiliation: OpenKalki
+    email: openkalki@proton.me
+version: "1.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25553591"
+repository-code: "https://github.com/openkalki-org/bd-minority"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: >-
+  The research record, evidence log (archived snapshots and SHA-256 checksums),
+  case chronology, comparison of incident counts, reference audit, Bengali
+  translation check, simulated peer-review reports and scripts behind the paper
+  "Process as Punishment: Sedition, Abetment Liability and the Detention of
+  Chinmoy Krishna Das in Bangladesh, 2024–2026". Text and data CC BY 4.0;
+  scripts MIT; deposited third-party documents keep their own terms.
+keywords:
+  - Bangladesh
+  - pretrial detention
+  - sedition
+  - abetment
+  - Hindu minority
+  - communal violence
+  - ICCPR
+  - open data
+  - verification
+preferred-citation:
+  type: generic
+  title: "Process as Punishment: Sedition, Abetment Liability and the Detention of Chinmoy Krishna Das in Bangladesh, 2024–2026"
+  authors:
+    - family-names: Dey
+      given-names: Robin
+      orcid: "https://orcid.org/0009-0008-5169-2461"
+      affiliation: OpenKalki
+  year: 2026
+  publisher:
+    name: Preprints.org
+  notes: "Preprint."

@@ -1,0 +1,77 @@
+{
+ "translator": "A",
+ "items": [
+  {
+   "n": 1,
+   "translation": "Samakal investigated 296 of 981 allegations from 21 districts and found communal violence to be substantiated in 135. Allegations in 38 cases, including temple occupation/seizure and attacks, were not substantiated. The remaining 123 incidents occurred due to political disputes. The victims are office-holding leaders of the Awami League.",
+   "gloss": "সমকাল = Samakal (newspaper); ২১ = 21; জেলার = of districts; ৯৮১ = 981; অভিযোগের = of allegations/complaints; ২৯৬টির = of 296 [of them]; তথ্যানুসন্ধান = fact-finding/investigation; কর = do (likely truncated 'করে' = having done); ১৩৫টিতে = in 135; সাম্প্রদায়িক = communal; সহিংসতার = of violence; সত্যতা = truth/veracity/substantiation; পেয়েছে = has found; মন্দির = temple; দখল = seizure/occupation; হামলাসহ = including attack(s); ৩৮ = 38; অভিযোগের = of allegations; সত্যতা = truth; মেলেনি = was not found/did not match; বাকি = remaining; ১২৩ = 123; ঘটনা = incidents; রাজনৈতিক = political; বিরোধে = in/from dispute(s); হয়েছে = happened; আক্রান্তরা = the attacked/victims; আওয়ামী লীগের = of the Awami League; পদধারী = post-holding/office-bearing; নেতা = leader(s)",
+   "notes": "'তথ্যানুসন্ধান কর' appears to be a typo/truncation of 'তথ্যানুসন্ধান করে' (having investigated); meaning is clear. 135+38+123 = 296. 'সত্যতা পেয়েছে' = 'found the truth of / found substantiated' (positive verification by Samakal). 'সত্যতা মেলেনি' = 'truth/veracity was not found' — i.e. NOT substantiated/could not be verified; it does NOT explicitly say the allegations were false or fabricated, though in news usage it is often read that way. Strength: 'not substantiated', not 'proven false'. 'মন্দির দখল, হামলাসহ' — the 38 include (not exclusively) temple seizure and attack allegations. 'রাজনৈতিক বিরোধে হয়েছে' is an unhedged assertion by Samakal that the 123 happened from political disputes. 'আক্রান্তরা ... নেতা' — the string does not say explicitly whether this refers to the 123 only (most natural reading, adjacent sentence) or all victims; no 'all'/'most' quantifier, so it reads as a general statement. Also no word marking them Hindu or not. Samakal is the agent of all findings."
+  },
+  {
+   "n": 2,
+   "translation": "According to the Oikya Parishad's statistics, 87 incidents of communal violence took place in Panchagarh. Samakal investigated 10 incidents.",
+   "gloss": "ঐক্য পরিষদের = of the Oikya (Unity) Parishad/Council; পরিসংখ্যান = statistics; অনুযায়ী = according to; পঞ্চগড়ে = in Panchagarh; ৮৭টি = 87; সাম্প্রদায়িক = communal; সহিংসতার = of violence; ঘটনা = incidents; ঘটেছে = occurred; সমকাল = Samakal; ১০টি = 10; ঘটনার = of incidents; অনুসন্ধান = investigation; করেছে = did",
+   "notes": "The 87 figure and its characterisation as 'communal violence' are attributed to the Oikya Parishad ('according to'), not asserted by Samakal. Samakal investigated only 10 of them; no result is stated in this string."
+  },
+  {
+   "n": 3,
+   "translation": "According to the Oikya Parishad's list, 44 attacks took place in Lalmonirhat. Samakal investigated 10 incidents.",
+   "gloss": "ঐক্য পরিষদের = of the Oikya Parishad; তালিকা = list; অনুযায়ী = according to; লালমনিরহাটে = in Lalmonirhat; ৪৪টি = 44; হামলা = attack(s); হয়েছে = took place; সমকাল = Samakal; ১০টি = 10; ঘটনা = incidents; অনুসন্ধান = investigation; করেছে = did",
+   "notes": "Here 'হামলা' (attacks) rather than 'communal violence'; attribution to the Parishad's list. No outcome of Samakal's investigation is given."
+  },
+  {
+   "n": 4,
+   "translation": "There are 42 incidents on the list in Bogura. Samakal investigated all of them and found 29 incidents to be substantiated.",
+   "gloss": "বগুড়ায় = in Bogura; ৪২টি = 42; ঘটনা = incidents; রয়েছে = are/exist; তালিকায় = on the list; সমকাল = Samakal; সব = all; অনুসন্ধান = investigation; করে = having done; ২৯ = 29; ঘটনার = of incidents; সত্যতা = truth/veracity; পেয়েছে = found",
+   "notes": "'সত্যতা পেয়েছে' = found the incidents to be true/substantiated. The string does not say what was found for the other 13 (not stated as false), nor whether the 29 were found to be communal specifically or merely that the incident occurred — ambiguous."
+  },
+  {
+   "n": 5,
+   "translation": "Samakal investigated all 13 incidents in Chattogram and found two of them to be substantiated.",
+   "gloss": "চট্টগ্রামের = of Chattogram (Chittagong); ১৩ = 13; ঘটনার = of incidents; সবক'টির = of all of them; অনুসন্ধান = investigation; করে = having done; দুটির = of two; সত্যতা = truth/veracity; পেয়েছে = found; সমকাল = Samakal",
+   "notes": "Same ambiguity as #4: 'সত্যতা' could mean the incident happened as alleged vs. was communal in nature; the remaining 11 are not described (not explicitly called false)."
+  },
+  {
+   "n": 6,
+   "translation": "Samakal asked [name], member-secretary of the Oikya Parishad's data-collection and monitoring cell, what the definition/explanation of communal violence is.",
+   "gloss": "সাম্প্রদায়িক = communal; সহিংসতার = of violence; ব্যাখ্যা = explanation/definition/interpretation; কী = what; তা = that; ঐক্য পরিষদের = of the Oikya Parishad; তথ্য = information/data; সংগ্রহ = collection; ও = and; মনিটরিং = monitoring; সেলের = of the cell; সদস্য সচিব = member-secretary; [নাম]-এর কাছে = from/of [name]; জানতে চেয়েছিল = wanted to know/asked; সমকাল = Samakal",
+   "notes": "'ব্যাখ্যা' is broader than 'definition' — explanation/interpretation; 'how do you define' is a fair rendering. Samakal is the questioner; [name] holds the post of member-secretary of the cell."
+  },
+  {
+   "n": 7,
+   "translation": "Why are the names of attacked Muslim leaders and activists of the Awami League not on the list? Is it only an attack on Hindu leaders and activists that counts as minority persecution? In response to these questions, [name] said, 'Let the government investigate. Not even a single act of communal violence is acceptable.'",
+   "gloss": "আওয়ামী লীগের = of the Awami League; আক্রান্ত = attacked; মুসলমান = Muslim; নেতাকর্মীর = of leaders-and-activists; নাম = names; তালিকায় = on the list; নেই = are not; কেন = why; হিন্দু = Hindu; নেতাকর্মী = leaders-and-activists; আক্রান্ত হওয়াই = being attacked itself/only; কী = what/[question marker]; সংখ্যালঘু = minority; নির্যাতন = persecution/oppression; এসব = these; প্রশ্নে = on/to questions; [নাম] = [name]; বলেন = said; সরকার = government; তদন্ত = investigation; করুক = let (it) do; একটি = one/a single; সাম্প্রদায়িক = communal; সহিংসতাও = even violence; তো = surely/after all (emphatic); গ্রহণযোগ্য = acceptable; নয় = is not",
+   "notes": "The two questions are Samakal's (paraphrased as reporter's questions), not [name]'s. '-ই' in 'হওয়াই' gives 'is it precisely/only that Hindu leaders being attacked = minority persecution?' — implies a critical framing. 'কী' here functions as the yes/no question particle (standard spelling 'কি'); read as 'Is ... ?'. [name]'s reply does not directly answer either question: he deflects ('let the government investigate') and states a normative position. 'করুক' is 3rd-person imperative/optative: 'let the government investigate' — a call/invitation, not a statement that the government is investigating. 'একটি ... ও তো' = 'not even one'; 'তো' adds emphasis ('surely, after all'). He neither admits nor denies the list's omissions."
+  },
+  {
+   "n": 8,
+   "translation": "Let the government investigate.",
+   "gloss": "সরকার = government; তদন্ত = investigation; করুক = let (it) do / should do",
+   "notes": "3rd-person jussive: 'let the government investigate' / 'the government should investigate'. Not a past or present claim that an investigation exists; a demand/suggestion, possibly deflective."
+  },
+  {
+   "n": 9,
+   "translation": "If anyone tries to live in peace by uprooting/driving us out, then this land will become Afghanistan, will become Syria.",
+   "gloss": "কেউ = anyone/someone; যদি = if; আমাদের = us; উৎখাত = uprooting/eviction/ousting; করে = having done/by doing; শান্তিতে = in peace; থাকার = of living/staying; চেষ্টা = attempt; করেন = does (honorific); তাহলে = then; এ = this; ভূমি = land; আফগানিস্তান = Afghanistan; হবে = will become; সিরিয়া = Syria; হবে = will become",
+   "notes": "Conditional warning/prediction, not a threat by the speaker in the grammatical sense: 'this land will become Afghanistan/Syria' (i.e. descend into conflict/extremism). 'উৎখাত' = uproot, evict, oust, drive out (strong). 'করেন' is honorific/polite form of 'does' — possibly addressing or referring to someone respectfully or generically. 'আমাদের' = 'us' — the group is not identified in the string."
+  },
+  {
+   "n": 10,
+   "translation": "As the instigator of the incident",
+   "gloss": "ঘটনার = of the incident; উসকানিদাতা = instigator/inciter (one who provokes); হিসেবে = as/in the capacity of",
+   "notes": "Fragment. 'হিসেবে' = 'as', i.e. in the role of — in context of an accusation it states the basis of the accusation, not a finding of guilt."
+  },
+  {
+   "n": 11,
+   "translation": "Chinmoy was made an accused in this case as the instigator of the incident.",
+   "gloss": "ঘটনার = of the incident; উসকানিদাতা = instigator; হিসেবে = as; চিন্ময়কে = Chinmoy (object); এই = this; মামলার = of the case; আসামি = accused/defendant; করা হয় = was made (passive)",
+   "notes": "Passive construction 'করা হয়' — agent (who named him: police/complainant) is not stated. 'আসামি' = accused/defendant in a case (not convicted). 'উসকানিদাতা হিসেবে' = on the allegation of being the instigator; the sentence reports the basis of the accusation, not a proven fact. Tense: 'করা হয়' is simple present form commonly used for past narration ('was made')."
+  },
+  {
+   "n": 12,
+   "translation": "Court sources said that among the accused in the Saiful murder case, [name 1], [name 2] and [name 3] have given confessional statements in court.",
+   "gloss": "আদালত = court; সূত্র = source(s); জানায় = report/inform (said); সাইফুল = Saiful; হত্যার = of the murder/killing; আসামিদের = of the accused; মধ্যে = among; [নাম ১], [নাম ২] ও [নাম ৩] = [name 1], [name 2] and [name 3]; আদালতে = in court; স্বীকারোক্তিমূলক = confessional; জবানবন্দি = statement/deposition; দিয়েছেন = have given (honorific)",
+   "notes": "Attributed to unnamed 'court sources', not to a court order or judgment. 'স্বীকারোক্তিমূলক জবানবন্দি' = confessional statement (in Bangladeshi practice typically recorded before a magistrate); it is a confession by the accused, not a conviction, and its content (what they confessed to) is not given. 'হত্যা' = murder/killing. 'আসামি' = accused. Honorific verb 'দিয়েছেন' has no semantic weight."
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "service": "yandex_via_mozhi",
+ "endpoint": "https://mozhi.pussthecat.org/api/translate",
+ "note": "Yandex Translate reached through the Mozhi front-end instance mozhi.pussthecat.org (engine=yandex).",
+ "run_by": "PRESS agent (Claude Opus 5.5), script [internal path] (copy: translation-check/mt.py)",
+ "records": [
+  {
+   "id": "Q1",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:09:50Z",
+   "http": 200,
+   "input": "সরকার তদন্ত করুক",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"The government should investigate\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"The government should investigate\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "The government should investigate"
+  },
+  {
+   "id": "Q2",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:09:58Z",
+   "http": 200,
+   "input": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"If anyone tries to overthrow us and live in peace, this land will be Afghanistan, Syria.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"If anyone tries to overthrow us and live in peace, this land will be Afghanistan, Syria.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "If anyone tries to overthrow us and live in peace, this land will be Afghanistan, Syria."
+  },
+  {
+   "id": "Q3",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:10:07Z",
+   "http": 200,
+   "input": "ঘটনার উসকানিদাতা হিসেবে",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"As the instigator of the incident\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"As the instigator of the incident\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "As the instigator of the incident"
+  },
+  {
+   "id": "H1",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:10:14Z",
+   "http": 200,
+   "input": "পতাকাকাণ্ড: সনাতন জাগরণ মঞ্চের মুখপাত্রসহ ১৯ জনের বিরুদ্ধে রাষ্ট্রদোহ মামলা",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Flag hoax: sedition case against 19 people, including Spokesman of Sanatan Jagran Manch\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Flag hoax: sedition case against 19 people, including Spokesman of Sanatan Jagran Manch\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Flag hoax: sedition case against 19 people, including Spokesman of Sanatan Jagran Manch"
+  },
+  {
+   "id": "H2",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:10:23Z",
+   "http": 200,
+   "input": "রাষ্ট্রদ্রোহ মামলায় চিন্ময় দাসের জামিন স্থগিত",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Chinmoy Das bail suspended in sedition case\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Chinmoy Das bail suspended in sedition case\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Chinmoy Das bail suspended in sedition case"
+  },
+  {
+   "id": "H3",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:10:36Z",
+   "http": 200,
+   "input": "আইনজীবী আলিফ হত্যার অভিযোগপত্রে প্রধান আসামি চিন্ময়",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Chinmay is the main accused in the murder case of lawyer Alif.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Chinmay is the main accused in the murder case of lawyer Alif.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Chinmay is the main accused in the murder case of lawyer Alif."
+  },
+  {
+   "id": "H4",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:10:44Z",
+   "http": 200,
+   "input": "চিন্ময় কৃষ্ণকে চট্টগ্রাম কারাগার থেকে কেরাণীগঞ্জে স্থানান্তর",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Chinmay Krishna transferred from Chittagong jail to Keraniganj\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Chinmay Krishna transferred from Chittagong jail to Keraniganj\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Chinmay Krishna transferred from Chittagong jail to Keraniganj"
+  },
+  {
+   "id": "H5",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:10:53Z",
+   "http": 200,
+   "input": "চট্টগ্রামে গেরুয়া পতাকাকাণ্ড: ১৯ জনের বিরুদ্ধে রাষ্ট্রদ্রোহ মামলা",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Chittagong garua flag hoax: sedition case against 19 accused\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Chittagong garua flag hoax: sedition case against 19 accused\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Chittagong garua flag hoax: sedition case against 19 accused"
+  },
+  {
+   "id": "H6",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:01Z",
+   "http": 200,
+   "input": "চট্টগ্রামে ৮ দফা দাবিতে হিন্দু সম্প্রদায়ের গণসমাবেশ, ঢাকা অভিমুখে লংমার্চের ঘোষণা",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Hindu community holds mass rally in Chittagong, announces long march towards Dhaka\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Hindu community holds mass rally in Chittagong, announces long march towards Dhaka\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Hindu community holds mass rally in Chittagong, announces long march towards Dhaka"
+  },
+  {
+   "id": "H7",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:09Z",
+   "http": 200,
+   "input": "চিন্ময়সহ ৩৯ জনের বিচার শুরুর আদেশ",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"The trial of 39 people, including\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"The trial of 39 people, including\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "The trial of 39 people, including"
+  },
+  {
+   "id": "H8",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:18Z",
+   "http": 200,
+   "input": "সাম্প্রদায়িক সহিংসতার সত্যতা ১৩৫টিতে",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"The truth about communal violence in 135\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"The truth about communal violence in 135\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "The truth about communal violence in 135"
+  },
+  {
+   "id": "H9",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:26Z",
+   "http": 200,
+   "input": "চট্টগ্রামে নিহত আইনজীবী সাইফুল ইসলাম আলিফের পরিচয় ও ঘটনা সম্পর্কে যা জানা যাচ্ছে",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"What is known about the identity and events of Saiful Islam Alif, a lawyer killed in Chittagong\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"What is known about the identity and events of Saiful Islam Alif, a lawyer killed in Chittagong\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "What is known about the identity and events of Saiful Islam Alif, a lawyer killed in Chittagong"
+  },
+  {
+   "id": "P1",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:35Z",
+   "http": 200,
+   "input": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Out of 981 complaints in 21 districts, 296 were found to be facts of communal violence and 135 were found to be facts of communal violence. 38 charges, including Temple seizure and assault, have not been substantiated. The remaining 123 cases were in political disputes. The victims are Awami League leaders.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Out of 981 complaints in 21 districts, 296 were found to be facts of communal violence and 135 were found to be facts of communal violence. 38 charges, including Temple seizure and assault, have not been substantiated. The remaining 123 cases were in political disputes. The victims are Awami League leaders.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Out of 981 complaints in 21 districts, 296 were found to be facts of communal violence and 135 were found to be facts of communal violence. 38 charges, including Temple seizure and assault, have not been substantiated. The remaining 123 cases were in political disputes. The victims are Awami League leaders."
+  },
+  {
+   "id": "P2",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:43Z",
+   "http": 200,
+   "input": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে মনীন্দ্র কুমার বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Why is the name of the Muslim leader of the Awami League not on the list? Asked whether the attack on the Hindu leader was an atrocity on the minority community, Kumar said the government should investigate. Communal violence is unacceptable.’\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Why is the name of the Muslim leader of the Awami League not on the list? Asked whether the attack on the Hindu leader was an atrocity on the minority community, Kumar said the government should investigate. Communal violence is unacceptable.’\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Why is the name of the Muslim leader of the Awami League not on the list? Asked whether the attack on the Hindu leader was an atrocity on the minority community, Kumar said the government should investigate. Communal violence is unacceptable.’"
+  },
+  {
+   "id": "P2b",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:52Z",
+   "http": 200,
+   "input": "যদিও ক্ষমতাচ্যুত দলের আক্রান্ত মুসলমান নেতাকর্মীর নাম নেই তালিকায়।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"However, the name of the Muslim leader of the ousted party is not on the list.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"However, the name of the Muslim leader of the ousted party is not on the list.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "However, the name of the Muslim leader of the ousted party is not on the list."
+  },
+  {
+   "id": "P3",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:11:59Z",
+   "http": 200,
+   "input": "এলাকায় এলাকায় একেকটা যুব গোষ্ঠী গড়ে তুলুন। আমাদের দেবালয় আমরা পাহারা দেব।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Create youth groups in the area. We will guard the temple.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Create youth groups in the area. We will guard the temple.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Create youth groups in the area. We will guard the temple."
+  },
+  {
+   "id": "P4",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:12:07Z",
+   "http": 200,
+   "input": "এটা সুশৃঙ্খল আন্দোলন, রাজনৈতিক আন্দোলন নয়।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"This is an orderly movement, not a political movement.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"This is an orderly movement, not a political movement.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "This is an orderly movement, not a political movement."
+  },
+  {
+   "id": "P5",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:12:15Z",
+   "http": 200,
+   "input": "[নাম] নামের এক ব্যক্তি বুধবার গভীর রাতে নগরীর কোতোয়ালি থানায় দণ্ডিবিধির ১২০(খ)/ ১২৪(ক)/ ১৫৩(ক)/ ১০৯/৩৪ ধারায় মামলাটি দায়ের করেন।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"A case under Sections 120(B)/ 124(A)/ 153(A)/ 109/34 of the IPC was registered at Kotwali police station on Wednesday night.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"A case under Sections 120(B)/ 124(A)/ 153(A)/ 109/34 of the IPC was registered at Kotwali police station on Wednesday night.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "A case under Sections 120(B)/ 124(A)/ 153(A)/ 109/34 of the IPC was registered at Kotwali police station on Wednesday night."
+  },
+  {
+   "id": "P6",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:12:26Z",
+   "http": 200,
+   "input": "ওই ঘটনায় আইনজীবী আলিফের বাবার করা মামলায় চিন্ময় কৃষ্ণ ব্রহ্মচারীর নাম না থাকলেও পুলিশ তদন্ত প্রতিবেদনে তাকে প্রধান আসামি করে।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Chinmay Krishna Brahmachari, though not named in the case filed by lawyer Alif's father, was named as the prime accused in the police investigation report.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Chinmay Krishna Brahmachari, though not named in the case filed by lawyer Alif's father, was named as the prime accused in the police investigation report.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Chinmay Krishna Brahmachari, though not named in the case filed by lawyer Alif's father, was named as the prime accused in the police investigation report."
+  },
+  {
+   "id": "P7",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:12:35Z",
+   "http": 200,
+   "input": "বিডিনিউজ টোয়েন্টিফোর ডটকমকে তিনি বলেন, ‘রুটিন’ প্রক্রিয়ার অংশ হিসেবে তাকে কেরাণীগঞ্জে স্থানান্তর করা হয়েছে। “এটি সাধারণ প্রক্রিয়া। যেকোনো হাজতি বা কয়েদীকে যেকোন কারাগারে স্থানান্তর করা যায়।”",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"He told \\u003curl\\u003e that he has been shifted to Keraniganj as part of the’ routine ' process. “This is a normal process. Any Hajjati or prisoner can be transferred to any prison.”\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"He told \\u003curl\\u003e that he has been shifted to Keraniganj as part of the’ routine ' process. “This is a normal process. Any Hajjati or prisoner can be transferred to any prison.”\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "He told <url> that he has been shifted to Keraniganj as part of the’ routine ' process. “This is a normal process. Any Hajjati or prisoner can be transferred to any prison.”"
+  },
+  {
+   "id": "P8",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:12:45Z",
+   "http": 200,
+   "input": "মোট ৩৮ জনকে আসামি করে মামলার অভিযোগপত্র আদালতে জমা দেওয়া হয়েছে। মামলার প্রধান আসামি চিন্ময় দাস ব্রহ্মচারী।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"A total of 38 cases have been registered against the accused. The main accused in the case is Chinmoy Das Brahmachari.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"A total of 38 cases have been registered against the accused. The main accused in the case is Chinmoy Das Brahmachari.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "A total of 38 cases have been registered against the accused. The main accused in the case is Chinmoy Das Brahmachari."
+  },
+  {
+   "id": "P9",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:12:54Z",
+   "http": 200,
+   "input": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন। এতে উল্লেখ করা হয়, আইনজীবীর ঘাড়ে বঁটি দিয়ে দুটি কোপ দেন [নাম ২]; আর কিরিচ দিয়ে কোপান [নাম ১]।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"According to the court sources, Saiful [name 1], [Name 2] and [name 3] of the accused in the murder have given confessional testimony in the court. In it, it is mentioned that the lawyer gives two Kops with a noose around his neck [name 2]; and the Kopan with a kirich [name 1].\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"According to the court sources, Saiful [name 1], [Name 2] and [name 3] of the accused in the murder have given confessional testimony in the court. In it, it is mentioned that the lawyer gives two Kops with a noose around his neck [name 2]; and the Kopan with a kirich [name 1].\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "According to the court sources, Saiful [name 1], [Name 2] and [name 3] of the accused in the murder have given confessional testimony in the court. In it, it is mentioned that the lawyer gives two Kops with a noose around his neck [name 2]; and the Kopan with a kirich [name 1]."
+  },
+  {
+   "id": "P10",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:13:02Z",
+   "http": 200,
+   "input": "পরে বাদী নারাজি দিলে একই বছরের ২৫ আগস্ট আদালত আসামি [নাম]সহ ৩৯ জনের বিরুদ্ধে অভিযোগপত্র গ্রহণ করেন।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Later, when the plaintiff refused, on August 25 of the same year, the court accepted the charge sheet against 39 people, including the defendant [name].\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Later, when the plaintiff refused, on August 25 of the same year, the court accepted the charge sheet against 39 people, including the defendant [name].\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "Later, when the plaintiff refused, on August 25 of the same year, the court accepted the charge sheet against 39 people, including the defendant [name]."
+  },
+  {
+   "id": "P11",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:13:11Z",
+   "http": 200,
+   "input": "কড়া নিরাপত্তার মধ্য দিয়ে সকাল পৌনে ১০টার দিকে চিন্ময়সহ এই মামলার ২৩ আসামিকে চট্টগ্রাম কারাগার থেকে আদালতে হাজির করা হয়। মামলার বাকি ১৬ জন পলাতক।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"The 23 accused in the case, including Chinmay, were produced before the court from Chittagong jail at around 10 am. The remaining 16 are absconding.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"The 23 accused in the case, including Chinmay, were produced before the court from Chittagong jail at around 10 am. The remaining 16 are absconding.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "The 23 accused in the case, including Chinmay, were produced before the court from Chittagong jail at around 10 am. The remaining 16 are absconding."
+  },
+  {
+   "id": "P12",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:13:19Z",
+   "http": 200,
+   "input": "এর আগে ২৯ এপ্রিল হাইকোর্ট তাকে স্থায়ী জামিন দিয়েছিল।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"He was granted permanent bail by the High Court on April 29.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"He was granted permanent bail by the High Court on April 29.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "He was granted permanent bail by the High Court on April 29."
+  },
+  {
+   "id": "P13",
+   "service": "yandex_via_mozhi",
+   "endpoint": "https://mozhi.pussthecat.org/api/translate",
+   "utc": "2026-12-22T04:13:27Z",
+   "http": 200,
+   "input": "তবে, প্রাথমিকভাবে বাংলাদেশের কিছু গণমাধ্যমে তাকে সহকারী কৌশুলী হিসেবে উল্লেখ করা হলেও তিনি রাষ্ট্রের আইন কর্মকর্তা ছিলেন না বলে জানান মি. রাজ্জাক।",
+   "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"However, he was initially referred to in some Bangladeshi media as an assistant strategist, but he was not a law officer of the state. Razzaq.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"However, he was initially referred to in some Bangladeshi media as an assistant strategist, but he was not a law officer of the state. Razzaq.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+   "output": "However, he was initially referred to in some Bangladeshi media as an assistant strategist, but he was not a law officer of the state. Razzaq."
+  }
+ ]
+}

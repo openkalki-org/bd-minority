@@ -1,0 +1,268 @@
+{
+ "service": "mymemory",
+ "endpoint": "https://api.mymemory.translated.net/get",
+ "note": "MyMemory public API (anonymous, no key). Returns MT and/or translation-memory matches; all matches kept in raw.",
+ "run_by": "PRESS agent (Claude Opus 5.5), script [internal path] (copy: translation-check/mt.py)",
+ "records": [
+  {
+   "id": "Q1",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:09:46Z",
+   "http": 200,
+   "input": "সরকার তদন্ত করুক",
+   "raw": "{\"responseData\":{\"translatedText\":\"The government should investigate\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09b8\\u09b0\\u0995\\u09be\\u09b0 \\u09a4\\u09a6\\u09a8\\u09cd\\u09a4 \\u0995\\u09b0\\u09c1\\u0995\",\"translation\":\"The government should investigate\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:09:47\",\"last-update-date\":\"2026-12-22 04:09:47\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "The government should investigate"
+  },
+  {
+   "id": "Q2",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:09:54Z",
+   "http": 200,
+   "input": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+   "raw": "{\"responseData\":{\"translatedText\":\"If anyone tries to overthrow us and live in peace, this land will become Afghanistan, it will become Syria.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0995\\u09c7\\u0989 \\u09af\\u09a6\\u09bf \\u0986\\u09ae\\u09be\\u09a6\\u09c7\\u09b0 \\u0989\\u09ce\\u0996\\u09be\\u09a4 \\u0995\\u09b0\\u09c7 \\u09b6\\u09be\\u09a8\\u09cd\\u09a4\\u09bf\\u09a4\\u09c7 \\u09a5\\u09be\\u0995\\u09be\\u09b0 \\u099a\\u09c7\\u09b7\\u09cd\\u099f\\u09be \\u0995\\u09b0\\u09c7\\u09a8, \\u09a4\\u09be\\u09b9\\u09b2\\u09c7 \\u098f \\u09ad\\u09c2\\u09ae\\u09bf \\u0986\\u09ab\\u0997\\u09be\\u09a8\\u09bf\\u09b8\\u09cd\\u09a4\\u09be\\u09a8 \\u09b9\\u09ac\\u09c7, \\u09b8\\u09bf\\u09b0\\u09bf\\u09af\\u09bc\\u09be \\u09b9\\u09ac\\u09c7\\u0964\",\"translation\":\"If anyone tries to overthrow us and live in peace, this land will become Afghanistan, it will become Syria.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:09:55\",\"last-update-date\":\"2026-12-22 04:09:55\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "If anyone tries to overthrow us and live in peace, this land will become Afghanistan, it will become Syria."
+  },
+  {
+   "id": "Q3",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:10:03Z",
+   "http": 200,
+   "input": "ঘটনার উসকানিদাতা হিসেবে",
+   "raw": "{\"responseData\":{\"translatedText\":\"As the instigator of the incident\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0998\\u099f\\u09a8\\u09be\\u09b0 \\u0989\\u09b8\\u0995\\u09be\\u09a8\\u09bf\\u09a6\\u09be\\u09a4\\u09be \\u09b9\\u09bf\\u09b8\\u09c7\\u09ac\\u09c7\",\"translation\":\"As the instigator of the incident\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:10:03\",\"last-update-date\":\"2026-12-22 04:10:03\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "As the instigator of the incident"
+  },
+  {
+   "id": "H1",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:10:10Z",
+   "http": 200,
+   "input": "পতাকাকাণ্ড: সনাতন জাগরণ মঞ্চের মুখপাত্রসহ ১৯ জনের বিরুদ্ধে রাষ্ট্রদোহ মামলা",
+   "raw": "{\"responseData\":{\"translatedText\":\"Flag Incident: Sedition charges filed against 19 individuals, including the spokesperson of the Sanatan Jagran Manch\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09aa\\u09a4\\u09be\\u0995\\u09be\\u0995\\u09be\\u09a3\\u09cd\\u09a1: \\u09b8\\u09a8\\u09be\\u09a4\\u09a8 \\u099c\\u09be\\u0997\\u09b0\\u09a3 \\u09ae\\u099e\\u09cd\\u099a\\u09c7\\u09b0 \\u09ae\\u09c1\\u0996\\u09aa\\u09be\\u09a4\\u09cd\\u09b0\\u09b8\\u09b9 \\u09e7\\u09ef \\u099c\\u09a8\\u09c7\\u09b0 \\u09ac\\u09bf\\u09b0\\u09c1\\u09a6\\u09cd\\u09a7\\u09c7 \\u09b0\\u09be\\u09b7\\u09cd\\u099f\\u09cd\\u09b0\\u09a6\\u09cb\\u09b9 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\",\"translation\":\"Flag Incident: Sedition charges filed against 19 individuals, including the spokesperson of the Sanatan Jagran Manch\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:10:11\",\"last-update-date\":\"2026-12-22 04:10:11\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Flag Incident: Sedition charges filed against 19 individuals, including the spokesperson of the Sanatan Jagran Manch"
+  },
+  {
+   "id": "H2",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:10:19Z",
+   "http": 200,
+   "input": "রাষ্ট্রদ্রোহ মামলায় চিন্ময় দাসের জামিন স্থগিত",
+   "raw": "{\"responseData\":{\"translatedText\":\"Chinmoy Das's bail suspended in the sedition case\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09b0\\u09be\\u09b7\\u09cd\\u099f\\u09cd\\u09b0\\u09a6\\u09cd\\u09b0\\u09cb\\u09b9 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u09af\\u09bc \\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc \\u09a6\\u09be\\u09b8\\u09c7\\u09b0 \\u099c\\u09be\\u09ae\\u09bf\\u09a8 \\u09b8\\u09cd\\u09a5\\u0997\\u09bf\\u09a4\",\"translation\":\"Chinmoy Das's bail suspended in the sedition case\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:10:20\",\"last-update-date\":\"2026-12-22 04:10:20\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Chinmoy Das's bail suspended in the sedition case"
+  },
+  {
+   "id": "H3",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:10:27Z",
+   "http": 200,
+   "input": "আইনজীবী আলিফ হত্যার অভিযোগপত্রে প্রধান আসামি চিন্ময়",
+   "raw": "{\"responseData\":{\"translatedText\":\"Chinmoy is the prime accused in the charge sheet for the murder of lawyer Alif.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0986\\u0987\\u09a8\\u099c\\u09c0\\u09ac\\u09c0 \\u0986\\u09b2\\u09bf\\u09ab \\u09b9\\u09a4\\u09cd\\u09af\\u09be\\u09b0 \\u0985\\u09ad\\u09bf\\u09af\\u09cb\\u0997\\u09aa\\u09a4\\u09cd\\u09b0\\u09c7 \\u09aa\\u09cd\\u09b0\\u09a7\\u09be\\u09a8 \\u0986\\u09b8\\u09be\\u09ae\\u09bf \\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc\",\"translation\":\"Chinmoy is the prime accused in the charge sheet for the murder of lawyer Alif.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:10:28\",\"last-update-date\":\"2026-12-22 04:10:28\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Chinmoy is the prime accused in the charge sheet for the murder of lawyer Alif."
+  },
+  {
+   "id": "H4",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:10:41Z",
+   "http": 200,
+   "input": "চিন্ময় কৃষ্ণকে চট্টগ্রাম কারাগার থেকে কেরাণীগঞ্জে স্থানান্তর",
+   "raw": "{\"responseData\":{\"translatedText\":\"Transfer of Chinmoy Krishna from Chittagong Prison to Keraniganj\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc \\u0995\\u09c3\\u09b7\\u09cd\\u09a3\\u0995\\u09c7 \\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae \\u0995\\u09be\\u09b0\\u09be\\u0997\\u09be\\u09b0 \\u09a5\\u09c7\\u0995\\u09c7 \\u0995\\u09c7\\u09b0\\u09be\\u09a3\\u09c0\\u0997\\u099e\\u09cd\\u099c\\u09c7 \\u09b8\\u09cd\\u09a5\\u09be\\u09a8\\u09be\\u09a8\\u09cd\\u09a4\\u09b0\",\"translation\":\"Transfer of Chinmoy Krishna from Chittagong Prison to Keraniganj\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:10:41\",\"last-update-date\":\"2026-12-22 04:10:41\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Transfer of Chinmoy Krishna from Chittagong Prison to Keraniganj"
+  },
+  {
+   "id": "H5",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:10:49Z",
+   "http": 200,
+   "input": "চট্টগ্রামে গেরুয়া পতাকাকাণ্ড: ১৯ জনের বিরুদ্ধে রাষ্ট্রদ্রোহ মামলা",
+   "raw": "{\"responseData\":{\"translatedText\":\"Saffron flag incident in Chittagong: Sedition case filed against 19 people\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae\\u09c7 \\u0997\\u09c7\\u09b0\\u09c1\\u09af\\u09bc\\u09be \\u09aa\\u09a4\\u09be\\u0995\\u09be\\u0995\\u09be\\u09a3\\u09cd\\u09a1: \\u09e7\\u09ef \\u099c\\u09a8\\u09c7\\u09b0 \\u09ac\\u09bf\\u09b0\\u09c1\\u09a6\\u09cd\\u09a7\\u09c7 \\u09b0\\u09be\\u09b7\\u09cd\\u099f\\u09cd\\u09b0\\u09a6\\u09cd\\u09b0\\u09cb\\u09b9 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\",\"translation\":\"Saffron flag incident in Chittagong: Sedition case filed against 19 people\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:10:49\",\"last-update-date\":\"2026-12-22 04:10:49\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"},{\"id\":\"424523506\",\"segment\":\"\\u099c\\u09c1\\u09a8\\u09be\\u09b0\\u09c7\\u09b0 \\u09ac\\u09bf\\u09b0\\u09c1\\u09a6\\u09cd\\u09a7\\u09c7 \\u09b0\\u09be\\u09b7\\u09cd\\u099f\\u09cd\\u09b0\\u09a6\\u09cd\\u09b0\\u09cb\\u09b9 \\u09ae\\u09be\\u09ae\\u09b2\\u09be \\u09a6\\u09be\\u09af\\u09bc\\u09c7\\u09b0\\u09c7\\u09b0 \\u09ae\\u09c2\\u09b2 \\u09ad\\u09bf\\u09a4\\u09cd\\u09a4\\u09bf \\u09b9\\u09bf\\u09b8\\u09c7\\u09ac\\u09c7 \\u09ac\\u09cd\\u09af\\u09ac\\u09b9\\u09be\\u09b0 \\u0995\\u09b0\\u09be \\u09b9\\u09af\\u09bc\\u09c7\\u099b\\u09c7 \\u0995\\u09be\\u09b0\\u09cd\\u099f\\u09c1\\u09a8\\u099f\\u09bf\\u0964\",\"translation\":\"This cartoon was used as a basis to charge Zunar with sedition.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":\"0\",\"reference\":null,\"usage-count\":2,\"subject\":\"All\",\"created-by\":\"Public_Corpora\",\"last-updated-by\":\"Public_Corpora\",\"create-date\":\"2016-02-24 04:50:55\",\"last-update-date\":\"2016-02-24 04:50:55\",\"match\":0.29,\"penalty\":0}]}",
+   "output": "Saffron flag incident in Chittagong: Sedition case filed against 19 people"
+  },
+  {
+   "id": "H6",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:10:57Z",
+   "http": 200,
+   "input": "চট্টগ্রামে ৮ দফা দাবিতে হিন্দু সম্প্রদায়ের গণসমাবেশ, ঢাকা অভিমুখে লংমার্চের ঘোষণা",
+   "raw": "{\"responseData\":{\"translatedText\":\"Hindu community holds a rally in Chittagong with 8 demands, announces a long march towards Dhaka\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae\\u09c7 \\u09ee \\u09a6\\u09ab\\u09be \\u09a6\\u09be\\u09ac\\u09bf\\u09a4\\u09c7 \\u09b9\\u09bf\\u09a8\\u09cd\\u09a6\\u09c1 \\u09b8\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09c7\\u09b0 \\u0997\\u09a3\\u09b8\\u09ae\\u09be\\u09ac\\u09c7\\u09b6, \\u09a2\\u09be\\u0995\\u09be \\u0985\\u09ad\\u09bf\\u09ae\\u09c1\\u0996\\u09c7 \\u09b2\\u0982\\u09ae\\u09be\\u09b0\\u09cd\\u099a\\u09c7\\u09b0 \\u0998\\u09cb\\u09b7\\u09a3\\u09be\",\"translation\":\"Hindu community holds a rally in Chittagong with 8 demands, announces a long march towards Dhaka\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:10:58\",\"last-update-date\":\"2026-12-22 04:10:58\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Hindu community holds a rally in Chittagong with 8 demands, announces a long march towards Dhaka"
+  },
+  {
+   "id": "H7",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:11:05Z",
+   "http": 200,
+   "input": "চিন্ময়সহ ৩৯ জনের বিচার শুরুর আদেশ",
+   "raw": "{\"responseData\":{\"translatedText\":\"Order to commence trial of 39 people, including Chinmoy\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc\\u09b8\\u09b9 \\u09e9\\u09ef \\u099c\\u09a8\\u09c7\\u09b0 \\u09ac\\u09bf\\u099a\\u09be\\u09b0 \\u09b6\\u09c1\\u09b0\\u09c1\\u09b0 \\u0986\\u09a6\\u09c7\\u09b6\",\"translation\":\"Order to commence trial of 39 people, including Chinmoy\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:11:06\",\"last-update-date\":\"2026-12-22 04:11:06\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Order to commence trial of 39 people, including Chinmoy"
+  },
+  {
+   "id": "H8",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:11:14Z",
+   "http": 200,
+   "input": "সাম্প্রদায়িক সহিংসতার সত্যতা ১৩৫টিতে",
+   "raw": "{\"responseData\":{\"translatedText\":\"The truth about communal violence in 135 words\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09b8\\u09be\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09bf\\u0995 \\u09b8\\u09b9\\u09bf\\u0982\\u09b8\\u09a4\\u09be\\u09b0 \\u09b8\\u09a4\\u09cd\\u09af\\u09a4\\u09be \\u09e7\\u09e9\\u09eb\\u099f\\u09bf\\u09a4\\u09c7\",\"translation\":\"The truth about communal violence in 135 words\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:11:14\",\"last-update-date\":\"2026-12-22 04:11:14\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "The truth about communal violence in 135 words"
+  },
+  {
+   "id": "H9",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:11:22Z",
+   "http": 200,
+   "input": "চট্টগ্রামে নিহত আইনজীবী সাইফুল ইসলাম আলিফের পরিচয় ও ঘটনা সম্পর্কে যা জানা যাচ্ছে",
+   "raw": "{\"responseData\":{\"translatedText\":\"What is known about the identity of the lawyer Saifullah Islam Alif, who was killed in Chittagong, and the incident\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae\\u09c7 \\u09a8\\u09bf\\u09b9\\u09a4 \\u0986\\u0987\\u09a8\\u099c\\u09c0\\u09ac\\u09c0 \\u09b8\\u09be\\u0987\\u09ab\\u09c1\\u09b2 \\u0987\\u09b8\\u09b2\\u09be\\u09ae \\u0986\\u09b2\\u09bf\\u09ab\\u09c7\\u09b0 \\u09aa\\u09b0\\u09bf\\u099a\\u09af\\u09bc \\u0993 \\u0998\\u099f\\u09a8\\u09be \\u09b8\\u09ae\\u09cd\\u09aa\\u09b0\\u09cd\\u0995\\u09c7 \\u09af\\u09be \\u099c\\u09be\\u09a8\\u09be \\u09af\\u09be\\u099a\\u09cd\\u099b\\u09c7\",\"translation\":\"What is known about the identity of the lawyer Saifullah Islam Alif, who was killed in Chittagong, and the incident\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:11:23\",\"last-update-date\":\"2026-12-22 04:11:23\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "What is known about the identity of the lawyer Saifullah Islam Alif, who was killed in Chittagong, and the incident"
+  },
+  {
+   "id": "P1",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:11:31Z",
+   "http": 200,
+   "input": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+   "raw": "{\"responseData\":{\"translatedText\":\"Samakal investigated 296 out of 981 complaints from 21 districts and found evidence of communal violence in 135 cases. 38 allegations, including temple takeovers and attacks, could not be verified. The remaining 123 incidents were due to political rivalry. The victims were leaders holding positions in the Awami League.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09b8\\u09ae\\u0995\\u09be\\u09b2 \\u09e8\\u09e7 \\u099c\\u09c7\\u09b2\\u09be\\u09b0 \\u09ef\\u09ee\\u09e7 \\u0985\\u09ad\\u09bf\\u09af\\u09cb\\u0997\\u09c7\\u09b0 \\u09e8\\u09ef\\u09ec\\u099f\\u09bf\\u09b0 \\u09a4\\u09a5\\u09cd\\u09af\\u09be\\u09a8\\u09c1\\u09b8\\u09a8\\u09cd\\u09a7\\u09be\\u09a8 \\u0995\\u09b0 \\u09e7\\u09e9\\u09eb\\u099f\\u09bf\\u09a4\\u09c7 \\u09b8\\u09be\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09bf\\u0995 \\u09b8\\u09b9\\u09bf\\u0982\\u09b8\\u09a4\\u09be\\u09b0 \\u09b8\\u09a4\\u09cd\\u09af\\u09a4\\u09be \\u09aa\\u09c7\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964 \\u09ae\\u09a8\\u09cd\\u09a6\\u09bf\\u09b0 \\u09a6\\u0996\\u09b2, \\u09b9\\u09be\\u09ae\\u09b2\\u09be\\u09b8\\u09b9 \\u09e9\\u09ee \\u0985\\u09ad\\u09bf\\u09af\\u09cb\\u0997\\u09c7\\u09b0 \\u09b8\\u09a4\\u09cd\\u09af\\u09a4\\u09be \\u09ae\\u09c7\\u09b2\\u09c7\\u09a8\\u09bf\\u0964 \\u09ac\\u09be\\u0995\\u09bf \\u09e7\\u09e8\\u09e9 \\u0998\\u099f\\u09a8\\u09be \\u09b0\\u09be\\u099c\\u09a8\\u09c8\\u09a4\\u09bf\\u0995 \\u09ac\\u09bf\\u09b0\\u09cb\\u09a7\\u09c7 \\u09b9\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964 \\u0986\\u0995\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09a4\\u09b0\\u09be \\u0986\\u0993\\u09af\\u09bc\\u09be\\u09ae\\u09c0 \\u09b2\\u09c0\\u0997\\u09c7\\u09b0 \\u09aa\\u09a6\\u09a7\\u09be\\u09b0\\u09c0 \\u09a8\\u09c7\\u09a4\\u09be\\u0964\",\"translation\":\"Samakal investigated 296 out of 981 complaints from 21 districts and found evidence of communal violence in 135 cases. 38 allegations, including temple takeovers and attacks, could not be verified. The remaining 123 incidents were due to political rivalry. The victims were leaders holding positions in the Awami League.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:11:32\",\"last-update-date\":\"2026-12-22 04:11:32\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Samakal investigated 296 out of 981 complaints from 21 districts and found evidence of communal violence in 135 cases. 38 allegations, including temple takeovers and attacks, could not be verified. The remaining 123 incidents were due to political rivalry. The victims were leaders holding positions in the Awami League."
+  },
+  {
+   "id": "P2",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:11:39Z",
+   "http": 200,
+   "input": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে মনীন্দ্র কুমার বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+   "raw": "{\"responseData\":{\"translatedText\":\"Why are the names of the Muslim leaders and activists of the Awami League who were attacked not included in the list? When asked whether the attacks on Hindu leaders constitute persecution of minorities, Manindra Kumar said, \\\"Let the government investigate. Even a single instance of communal violence is unacceptable.\\\"\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0986\\u0993\\u09af\\u09bc\\u09be\\u09ae\\u09c0 \\u09b2\\u09c0\\u0997\\u09c7\\u09b0 \\u0986\\u0995\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09a4 \\u09ae\\u09c1\\u09b8\\u09b2\\u09ae\\u09be\\u09a8 \\u09a8\\u09c7\\u09a4\\u09be\\u0995\\u09b0\\u09cd\\u09ae\\u09c0\\u09b0 \\u09a8\\u09be\\u09ae \\u09a4\\u09be\\u09b2\\u09bf\\u0995\\u09be\\u09af\\u09bc \\u09a8\\u09c7\\u0987 \\u0995\\u09c7\\u09a8? \\u09b9\\u09bf\\u09a8\\u09cd\\u09a6\\u09c1 \\u09a8\\u09c7\\u09a4\\u09be\\u0995\\u09b0\\u09cd\\u09ae\\u09c0 \\u0986\\u0995\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09a4 \\u09b9\\u0993\\u09af\\u09bc\\u09be\\u0987 \\u0995\\u09c0 \\u09b8\\u0982\\u0996\\u09cd\\u09af\\u09be\\u09b2\\u0998\\u09c1 \\u09a8\\u09bf\\u09b0\\u09cd\\u09af\\u09be\\u09a4\\u09a8\\u2013 \\u098f\\u09b8\\u09ac \\u09aa\\u09cd\\u09b0\\u09b6\\u09cd\\u09a8\\u09c7 \\u09ae\\u09a8\\u09c0\\u09a8\\u09cd\\u09a6\\u09cd\\u09b0 \\u0995\\u09c1\\u09ae\\u09be\\u09b0 \\u09ac\\u09b2\\u09c7\\u09a8, \\u2018\\u09b8\\u09b0\\u0995\\u09be\\u09b0 \\u09a4\\u09a6\\u09a8\\u09cd\\u09a4 \\u0995\\u09b0\\u09c1\\u0995\\u0964 \\u098f\\u0995\\u099f\\u09bf \\u09b8\\u09be\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09bf\\u0995 \\u09b8\\u09b9\\u09bf\\u0982\\u09b8\\u09a4\\u09be\\u0993 \\u09a4\\u09cb \\u0997\\u09cd\\u09b0\\u09b9\\u09a3\\u09af\\u09cb\\u0997\\u09cd\\u09af \\u09a8\\u09af\\u09bc\\u0964\\u2019\",\"translation\":\"Why are the names of the Muslim leaders and activists of the Awami League who were attacked not included in the list? When asked whether the attacks on Hindu leaders constitute persecution of minorities, Manindra Kumar said, \\\"Let the government investigate. Even a single instance of communal violence is unacceptable.\\\"\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:11:40\",\"last-update-date\":\"2026-12-22 04:11:40\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Why are the names of the Muslim leaders and activists of the Awami League who were attacked not included in the list? When asked whether the attacks on Hindu leaders constitute persecution of minorities, Manindra Kumar said, \"Let the government investigate. Even a single instance of communal violence is unacceptable.\""
+  },
+  {
+   "id": "P2b",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:11:48Z",
+   "http": 200,
+   "input": "যদিও ক্ষমতাচ্যুত দলের আক্রান্ত মুসলমান নেতাকর্মীর নাম নেই তালিকায়।",
+   "raw": "{\"responseData\":{\"translatedText\":\"However, the list does not include the names of the Muslim leaders of the ousted party who were attacked.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09af\\u09a6\\u09bf\\u0993 \\u0995\\u09cd\\u09b7\\u09ae\\u09a4\\u09be\\u099a\\u09cd\\u09af\\u09c1\\u09a4 \\u09a6\\u09b2\\u09c7\\u09b0 \\u0986\\u0995\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09a4 \\u09ae\\u09c1\\u09b8\\u09b2\\u09ae\\u09be\\u09a8 \\u09a8\\u09c7\\u09a4\\u09be\\u0995\\u09b0\\u09cd\\u09ae\\u09c0\\u09b0 \\u09a8\\u09be\\u09ae \\u09a8\\u09c7\\u0987 \\u09a4\\u09be\\u09b2\\u09bf\\u0995\\u09be\\u09af\\u09bc\\u0964\",\"translation\":\"However, the list does not include the names of the Muslim leaders of the ousted party who were attacked.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:11:48\",\"last-update-date\":\"2026-12-22 04:11:48\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "However, the list does not include the names of the Muslim leaders of the ousted party who were attacked."
+  },
+  {
+   "id": "P3",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:11:56Z",
+   "http": 200,
+   "input": "এলাকায় এলাকায় একেকটা যুব গোষ্ঠী গড়ে তুলুন। আমাদের দেবালয় আমরা পাহারা দেব।",
+   "raw": "{\"responseData\":{\"translatedText\":\"Form youth groups in each area. We will guard our temples.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u098f\\u09b2\\u09be\\u0995\\u09be\\u09af\\u09bc \\u098f\\u09b2\\u09be\\u0995\\u09be\\u09af\\u09bc \\u098f\\u0995\\u09c7\\u0995\\u099f\\u09be \\u09af\\u09c1\\u09ac \\u0997\\u09cb\\u09b7\\u09cd\\u09a0\\u09c0 \\u0997\\u09a1\\u09bc\\u09c7 \\u09a4\\u09c1\\u09b2\\u09c1\\u09a8\\u0964 \\u0986\\u09ae\\u09be\\u09a6\\u09c7\\u09b0 \\u09a6\\u09c7\\u09ac\\u09be\\u09b2\\u09af\\u09bc \\u0986\\u09ae\\u09b0\\u09be \\u09aa\\u09be\\u09b9\\u09be\\u09b0\\u09be \\u09a6\\u09c7\\u09ac\\u0964\",\"translation\":\"Form youth groups in each area. We will guard our temples.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:11:56\",\"last-update-date\":\"2026-12-22 04:11:56\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Form youth groups in each area. We will guard our temples."
+  },
+  {
+   "id": "P4",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:12:03Z",
+   "http": 200,
+   "input": "এটা সুশৃঙ্খল আন্দোলন, রাজনৈতিক আন্দোলন নয়।",
+   "raw": "{\"responseData\":{\"translatedText\":\"This is a disciplined movement, not a political movement.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u098f\\u099f\\u09be \\u09b8\\u09c1\\u09b6\\u09c3\\u0999\\u09cd\\u0996\\u09b2 \\u0986\\u09a8\\u09cd\\u09a6\\u09cb\\u09b2\\u09a8, \\u09b0\\u09be\\u099c\\u09a8\\u09c8\\u09a4\\u09bf\\u0995 \\u0986\\u09a8\\u09cd\\u09a6\\u09cb\\u09b2\\u09a8 \\u09a8\\u09af\\u09bc\\u0964\",\"translation\":\"This is a disciplined movement, not a political movement.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:12:04\",\"last-update-date\":\"2026-12-22 04:12:04\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"},{\"id\":\"424495046\",\"segment\":\"\\u09b8\\u09ac\\u099a\\u09c7\\u09af\\u09bc\\u09c7 \\u09a8\\u09bf\\u09b0\\u09aa\\u09c7\\u0995\\u09cd\\u09b7 \\u09aa\\u09b0\\u09cd\\u09af\\u09ac\\u09c7\\u0995\\u09cd\\u09b7\\u0995 \\u098f\\u0996\\u09a8 \\u09ac\\u09b2\\u099b\\u09c7\\u09a8, \\u0987\\u0982\\u09b2\\u09be\\u0995\\u09c7\\u09b0 \\u09b9\\u09be\\u09a4\\u09c7 \\u09b0\\u09be\\u09ac\\u09be\\u09b0 \\u0995\\u09c3\\u09b7\\u0995\\u09a6\\u09c7\\u09b0 \\u09aa\\u09cd\\u09b0\\u09a4\\u09bf\\u09ac\\u09be\\u09a6\\u09c7\\u09b0 \\u09ae\\u09a4\\u09cb \\u098f\\u0995\\u099f\\u09bf \\u09aa\\u09c2\\u09b0\\u09cd\\u09a3 \\u09aa\\u09cd\\u09b0\\u09b8\\u09cd\\u09ab\\u09c1\\u099f\\u09bf\\u09a4 \\u09b0\\u09be\\u099c\\u09a8\\u09c8\\u09a4\\u09bf\\u0995 \\u0986\\u09a8\\u09cd\\u09a6\\u09cb\\u09b2\\u09a8 \\u09b0\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964\",\"translation\":\"\\u2026most neutral observer now says Yingluck has a full blown political movement, the rubber farmers protest, on her hands.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":\"0\",\"reference\":null,\"usage-count\":2,\"subject\":\"All\",\"created-by\":\"Public_Corpora\",\"last-updated-by\":\"Public_Corpora\",\"create-date\":\"2016-02-24 04:50:55\",\"last-update-date\":\"2016-02-24 04:50:55\",\"match\":0.2,\"penalty\":0}]}",
+   "output": "This is a disciplined movement, not a political movement."
+  },
+  {
+   "id": "P5",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:12:11Z",
+   "http": 200,
+   "input": "[নাম] নামের এক ব্যক্তি বুধবার গভীর রাতে নগরীর কোতোয়ালি থানায় দণ্ডিবিধির ১২০(খ)/ ১২৪(ক)/ ১৫৩(ক)/ ১০৯/৩৪ ধারায় মামলাটি দায়ের করেন।",
+   "raw": "{\"responseData\":{\"translatedText\":\"A person named [Name] filed the case under Sections 120(B)\\/124(A)\\/153(A)\\/109\\/34 of the Penal Code at the Kotwali Police Station in the city late on Wednesday night.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"[\\u09a8\\u09be\\u09ae] \\u09a8\\u09be\\u09ae\\u09c7\\u09b0 \\u098f\\u0995 \\u09ac\\u09cd\\u09af\\u0995\\u09cd\\u09a4\\u09bf \\u09ac\\u09c1\\u09a7\\u09ac\\u09be\\u09b0 \\u0997\\u09ad\\u09c0\\u09b0 \\u09b0\\u09be\\u09a4\\u09c7 \\u09a8\\u0997\\u09b0\\u09c0\\u09b0 \\u0995\\u09cb\\u09a4\\u09cb\\u09af\\u09bc\\u09be\\u09b2\\u09bf \\u09a5\\u09be\\u09a8\\u09be\\u09af\\u09bc \\u09a6\\u09a3\\u09cd\\u09a1\\u09bf\\u09ac\\u09bf\\u09a7\\u09bf\\u09b0 \\u09e7\\u09e8\\u09e6(\\u0996)\\/ \\u09e7\\u09e8\\u09ea(\\u0995)\\/ \\u09e7\\u09eb\\u09e9(\\u0995)\\/ \\u09e7\\u09e6\\u09ef\\/\\u09e9\\u09ea \\u09a7\\u09be\\u09b0\\u09be\\u09af\\u09bc \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u099f\\u09bf \\u09a6\\u09be\\u09af\\u09bc\\u09c7\\u09b0 \\u0995\\u09b0\\u09c7\\u09a8\\u0964\",\"translation\":\"A person named [Name] filed the case under Sections 120(B)\\/124(A)\\/153(A)\\/109\\/34 of the Penal Code at the Kotwali Police Station in the city late on Wednesday night.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:12:12\",\"last-update-date\":\"2026-12-22 04:12:12\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "A person named [Name] filed the case under Sections 120(B)/124(A)/153(A)/109/34 of the Penal Code at the Kotwali Police Station in the city late on Wednesday night."
+  },
+  {
+   "id": "P6",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:12:22Z",
+   "http": 200,
+   "input": "ওই ঘটনায় আইনজীবী আলিফের বাবার করা মামলায় চিন্ময় কৃষ্ণ ব্রহ্মচারীর নাম না থাকলেও পুলিশ তদন্ত প্রতিবেদনে তাকে প্রধান আসামি করে।",
+   "raw": "{\"responseData\":{\"translatedText\":\"Although Chinmoy Krishna Brahmachari's name was not mentioned in the case filed by lawyer Alif's father, the police named him as the main accused in the investigation report.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0993\\u0987 \\u0998\\u099f\\u09a8\\u09be\\u09af\\u09bc \\u0986\\u0987\\u09a8\\u099c\\u09c0\\u09ac\\u09c0 \\u0986\\u09b2\\u09bf\\u09ab\\u09c7\\u09b0 \\u09ac\\u09be\\u09ac\\u09be\\u09b0 \\u0995\\u09b0\\u09be \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u09af\\u09bc \\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc \\u0995\\u09c3\\u09b7\\u09cd\\u09a3 \\u09ac\\u09cd\\u09b0\\u09b9\\u09cd\\u09ae\\u099a\\u09be\\u09b0\\u09c0\\u09b0 \\u09a8\\u09be\\u09ae \\u09a8\\u09be \\u09a5\\u09be\\u0995\\u09b2\\u09c7\\u0993 \\u09aa\\u09c1\\u09b2\\u09bf\\u09b6 \\u09a4\\u09a6\\u09a8\\u09cd\\u09a4 \\u09aa\\u09cd\\u09b0\\u09a4\\u09bf\\u09ac\\u09c7\\u09a6\\u09a8\\u09c7 \\u09a4\\u09be\\u0995\\u09c7 \\u09aa\\u09cd\\u09b0\\u09a7\\u09be\\u09a8 \\u0986\\u09b8\\u09be\\u09ae\\u09bf \\u0995\\u09b0\\u09c7\\u0964\",\"translation\":\"Although Chinmoy Krishna Brahmachari's name was not mentioned in the case filed by lawyer Alif's father, the police named him as the main accused in the investigation report.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:12:23\",\"last-update-date\":\"2026-12-22 04:12:23\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Although Chinmoy Krishna Brahmachari's name was not mentioned in the case filed by lawyer Alif's father, the police named him as the main accused in the investigation report."
+  },
+  {
+   "id": "P7",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:12:31Z",
+   "http": 200,
+   "input": "বিডিনিউজ টোয়েন্টিফোর ডটকমকে তিনি বলেন, ‘রুটিন’ প্রক্রিয়ার অংশ হিসেবে তাকে কেরাণীগঞ্জে স্থানান্তর করা হয়েছে। “এটি সাধারণ প্রক্রিয়া। যেকোনো হাজতি বা কয়েদীকে যেকোন কারাগারে স্থানান্তর করা যায়।”",
+   "raw": "{\"responseData\":{\"translatedText\":\"He told bdnews24.com that he was transferred to Keraniganj as part of the \\u2018routine\\u2019 process. \\u201cThis is a standard procedure. Any remand prisoner or convict can be transferred to any prison.\\u201d\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09ac\\u09bf\\u09a1\\u09bf\\u09a8\\u09bf\\u0989\\u099c \\u099f\\u09cb\\u09af\\u09bc\\u09c7\\u09a8\\u09cd\\u099f\\u09bf\\u09ab\\u09cb\\u09b0 \\u09a1\\u099f\\u0995\\u09ae\\u0995\\u09c7 \\u09a4\\u09bf\\u09a8\\u09bf \\u09ac\\u09b2\\u09c7\\u09a8, \\u2018\\u09b0\\u09c1\\u099f\\u09bf\\u09a8\\u2019 \\u09aa\\u09cd\\u09b0\\u0995\\u09cd\\u09b0\\u09bf\\u09af\\u09bc\\u09be\\u09b0 \\u0985\\u0982\\u09b6 \\u09b9\\u09bf\\u09b8\\u09c7\\u09ac\\u09c7 \\u09a4\\u09be\\u0995\\u09c7 \\u0995\\u09c7\\u09b0\\u09be\\u09a3\\u09c0\\u0997\\u099e\\u09cd\\u099c\\u09c7 \\u09b8\\u09cd\\u09a5\\u09be\\u09a8\\u09be\\u09a8\\u09cd\\u09a4\\u09b0 \\u0995\\u09b0\\u09be \\u09b9\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964 \\u201c\\u098f\\u099f\\u09bf \\u09b8\\u09be\\u09a7\\u09be\\u09b0\\u09a3 \\u09aa\\u09cd\\u09b0\\u0995\\u09cd\\u09b0\\u09bf\\u09af\\u09bc\\u09be\\u0964 \\u09af\\u09c7\\u0995\\u09cb\\u09a8\\u09cb \\u09b9\\u09be\\u099c\\u09a4\\u09bf \\u09ac\\u09be \\u0995\\u09af\\u09bc\\u09c7\\u09a6\\u09c0\\u0995\\u09c7 \\u09af\\u09c7\\u0995\\u09cb\\u09a8 \\u0995\\u09be\\u09b0\\u09be\\u0997\\u09be\\u09b0\\u09c7 \\u09b8\\u09cd\\u09a5\\u09be\\u09a8\\u09be\\u09a8\\u09cd\\u09a4\\u09b0 \\u0995\\u09b0\\u09be \\u09af\\u09be\\u09af\\u09bc\\u0964\\u201d\",\"translation\":\"He told bdnews24.com that he was transferred to Keraniganj as part of the \\u2018routine\\u2019 process. \\u201cThis is a standard procedure. Any remand prisoner or convict can be transferred to any prison.\\u201d\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:12:32\",\"last-update-date\":\"2026-12-22 04:12:32\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "He told bdnews24.com that he was transferred to Keraniganj as part of the ‘routine’ process. “This is a standard procedure. Any remand prisoner or convict can be transferred to any prison.”"
+  },
+  {
+   "id": "P8",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:12:41Z",
+   "http": 200,
+   "input": "মোট ৩৮ জনকে আসামি করে মামলার অভিযোগপত্র আদালতে জমা দেওয়া হয়েছে। মামলার প্রধান আসামি চিন্ময় দাস ব্রহ্মচারী।",
+   "raw": "{\"responseData\":{\"translatedText\":\"A charge sheet naming a total of 38 accused has been submitted to the court. The prime accused in the case is Chinmoy Das Brahmachari.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09ae\\u09cb\\u099f \\u09e9\\u09ee \\u099c\\u09a8\\u0995\\u09c7 \\u0986\\u09b8\\u09be\\u09ae\\u09bf \\u0995\\u09b0\\u09c7 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u09b0 \\u0985\\u09ad\\u09bf\\u09af\\u09cb\\u0997\\u09aa\\u09a4\\u09cd\\u09b0 \\u0986\\u09a6\\u09be\\u09b2\\u09a4\\u09c7 \\u099c\\u09ae\\u09be \\u09a6\\u09c7\\u0993\\u09af\\u09bc\\u09be \\u09b9\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u09b0 \\u09aa\\u09cd\\u09b0\\u09a7\\u09be\\u09a8 \\u0986\\u09b8\\u09be\\u09ae\\u09bf \\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc \\u09a6\\u09be\\u09b8 \\u09ac\\u09cd\\u09b0\\u09b9\\u09cd\\u09ae\\u099a\\u09be\\u09b0\\u09c0\\u0964\",\"translation\":\"A charge sheet naming a total of 38 accused has been submitted to the court. The prime accused in the case is Chinmoy Das Brahmachari.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:12:42\",\"last-update-date\":\"2026-12-22 04:12:42\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "A charge sheet naming a total of 38 accused has been submitted to the court. The prime accused in the case is Chinmoy Das Brahmachari."
+  },
+  {
+   "id": "P9",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:12:50Z",
+   "http": 200,
+   "input": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন। এতে উল্লেখ করা হয়, আইনজীবীর ঘাড়ে বঁটি দিয়ে দুটি কোপ দেন [নাম ২]; আর কিরিচ দিয়ে কোপান [নাম ১]।",
+   "raw": "{\"responseData\":{\"translatedText\":\"According to court sources, among the accused in the murder of Saifullah, [Name 1], [Name 2] and [Name 3] gave confessional statements in court. It is mentioned that [Name 2] struck the lawyer's neck twice with a machete, and [Name 1] struck him with a dagger.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0986\\u09a6\\u09be\\u09b2\\u09a4 \\u09b8\\u09c2\\u09a4\\u09cd\\u09b0 \\u099c\\u09be\\u09a8\\u09be\\u09af\\u09bc, \\u09b8\\u09be\\u0987\\u09ab\\u09c1\\u09b2 \\u09b9\\u09a4\\u09cd\\u09af\\u09be\\u09b0 \\u0986\\u09b8\\u09be\\u09ae\\u09bf\\u09a6\\u09c7\\u09b0 \\u09ae\\u09a7\\u09cd\\u09af\\u09c7 [\\u09a8\\u09be\\u09ae \\u09e7], [\\u09a8\\u09be\\u09ae \\u09e8] \\u0993 [\\u09a8\\u09be\\u09ae \\u09e9] \\u0986\\u09a6\\u09be\\u09b2\\u09a4\\u09c7 \\u09b8\\u09cd\\u09ac\\u09c0\\u0995\\u09be\\u09b0\\u09cb\\u0995\\u09cd\\u09a4\\u09bf\\u09ae\\u09c2\\u09b2\\u0995 \\u099c\\u09ac\\u09be\\u09a8\\u09ac\\u09a8\\u09cd\\u09a6\\u09bf \\u09a6\\u09bf\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u09a8\\u0964 \\u098f\\u09a4\\u09c7 \\u0989\\u09b2\\u09cd\\u09b2\\u09c7\\u0996 \\u0995\\u09b0\\u09be \\u09b9\\u09af\\u09bc, \\u0986\\u0987\\u09a8\\u099c\\u09c0\\u09ac\\u09c0\\u09b0 \\u0998\\u09be\\u09a1\\u09bc\\u09c7 \\u09ac\\u0981\\u099f\\u09bf \\u09a6\\u09bf\\u09af\\u09bc\\u09c7 \\u09a6\\u09c1\\u099f\\u09bf \\u0995\\u09cb\\u09aa \\u09a6\\u09c7\\u09a8 [\\u09a8\\u09be\\u09ae \\u09e8]; \\u0986\\u09b0 \\u0995\\u09bf\\u09b0\\u09bf\\u099a \\u09a6\\u09bf\\u09af\\u09bc\\u09c7 \\u0995\\u09cb\\u09aa\\u09be\\u09a8 [\\u09a8\\u09be\\u09ae \\u09e7]\\u0964\",\"translation\":\"According to court sources, among the accused in the murder of Saifullah, [Name 1], [Name 2] and [Name 3] gave confessional statements in court. It is mentioned that [Name 2] struck the lawyer's neck twice with a machete, and [Name 1] struck him with a dagger.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:12:51\",\"last-update-date\":\"2026-12-22 04:12:51\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "According to court sources, among the accused in the murder of Saifullah, [Name 1], [Name 2] and [Name 3] gave confessional statements in court. It is mentioned that [Name 2] struck the lawyer's neck twice with a machete, and [Name 1] struck him with a dagger."
+  },
+  {
+   "id": "P10",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:12:58Z",
+   "http": 200,
+   "input": "পরে বাদী নারাজি দিলে একই বছরের ২৫ আগস্ট আদালত আসামি [নাম]সহ ৩৯ জনের বিরুদ্ধে অভিযোগপত্র গ্রহণ করেন।",
+   "raw": "{\"responseData\":{\"translatedText\":\"Later, when the plaintiff filed an objection, the court accepted the charge sheet against 39 people, including the defendant [name], on August 25 of the same year.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09aa\\u09b0\\u09c7 \\u09ac\\u09be\\u09a6\\u09c0 \\u09a8\\u09be\\u09b0\\u09be\\u099c\\u09bf \\u09a6\\u09bf\\u09b2\\u09c7 \\u098f\\u0995\\u0987 \\u09ac\\u099b\\u09b0\\u09c7\\u09b0 \\u09e8\\u09eb \\u0986\\u0997\\u09b8\\u09cd\\u099f \\u0986\\u09a6\\u09be\\u09b2\\u09a4 \\u0986\\u09b8\\u09be\\u09ae\\u09bf [\\u09a8\\u09be\\u09ae]\\u09b8\\u09b9 \\u09e9\\u09ef \\u099c\\u09a8\\u09c7\\u09b0 \\u09ac\\u09bf\\u09b0\\u09c1\\u09a6\\u09cd\\u09a7\\u09c7 \\u0985\\u09ad\\u09bf\\u09af\\u09cb\\u0997\\u09aa\\u09a4\\u09cd\\u09b0 \\u0997\\u09cd\\u09b0\\u09b9\\u09a3 \\u0995\\u09b0\\u09c7\\u09a8\\u0964\",\"translation\":\"Later, when the plaintiff filed an objection, the court accepted the charge sheet against 39 people, including the defendant [name], on August 25 of the same year.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:12:59\",\"last-update-date\":\"2026-12-22 04:12:59\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Later, when the plaintiff filed an objection, the court accepted the charge sheet against 39 people, including the defendant [name], on August 25 of the same year."
+  },
+  {
+   "id": "P11",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:13:07Z",
+   "http": 200,
+   "input": "কড়া নিরাপত্তার মধ্য দিয়ে সকাল পৌনে ১০টার দিকে চিন্ময়সহ এই মামলার ২৩ আসামিকে চট্টগ্রাম কারাগার থেকে আদালতে হাজির করা হয়। মামলার বাকি ১৬ জন পলাতক।",
+   "raw": "{\"responseData\":{\"translatedText\":\"Under tight security, 23 accused in this case, including Chinmoy, were brought from Chittagong Central Jail to the court around 9:45 a.m. The remaining 16 accused in the case are absconding.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0995\\u09a1\\u09bc\\u09be \\u09a8\\u09bf\\u09b0\\u09be\\u09aa\\u09a4\\u09cd\\u09a4\\u09be\\u09b0 \\u09ae\\u09a7\\u09cd\\u09af \\u09a6\\u09bf\\u09af\\u09bc\\u09c7 \\u09b8\\u0995\\u09be\\u09b2 \\u09aa\\u09cc\\u09a8\\u09c7 \\u09e7\\u09e6\\u099f\\u09be\\u09b0 \\u09a6\\u09bf\\u0995\\u09c7 \\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc\\u09b8\\u09b9 \\u098f\\u0987 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u09b0 \\u09e8\\u09e9 \\u0986\\u09b8\\u09be\\u09ae\\u09bf\\u0995\\u09c7 \\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae \\u0995\\u09be\\u09b0\\u09be\\u0997\\u09be\\u09b0 \\u09a5\\u09c7\\u0995\\u09c7 \\u0986\\u09a6\\u09be\\u09b2\\u09a4\\u09c7 \\u09b9\\u09be\\u099c\\u09bf\\u09b0 \\u0995\\u09b0\\u09be \\u09b9\\u09af\\u09bc\\u0964 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u09b0 \\u09ac\\u09be\\u0995\\u09bf \\u09e7\\u09ec \\u099c\\u09a8 \\u09aa\\u09b2\\u09be\\u09a4\\u0995\\u0964\",\"translation\":\"Under tight security, 23 accused in this case, including Chinmoy, were brought from Chittagong Central Jail to the court around 9:45 a.m. The remaining 16 accused in the case are absconding.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:13:07\",\"last-update-date\":\"2026-12-22 04:13:07\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Under tight security, 23 accused in this case, including Chinmoy, were brought from Chittagong Central Jail to the court around 9:45 a.m. The remaining 16 accused in the case are absconding."
+  },
+  {
+   "id": "P12",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:13:16Z",
+   "http": 200,
+   "input": "এর আগে ২৯ এপ্রিল হাইকোর্ট তাকে স্থায়ী জামিন দিয়েছিল।",
+   "raw": "{\"responseData\":{\"translatedText\":\"Earlier, on April 29, the High Court had granted him permanent bail.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u098f\\u09b0 \\u0986\\u0997\\u09c7 \\u09e8\\u09ef \\u098f\\u09aa\\u09cd\\u09b0\\u09bf\\u09b2 \\u09b9\\u09be\\u0987\\u0995\\u09cb\\u09b0\\u09cd\\u099f \\u09a4\\u09be\\u0995\\u09c7 \\u09b8\\u09cd\\u09a5\\u09be\\u09af\\u09bc\\u09c0 \\u099c\\u09be\\u09ae\\u09bf\\u09a8 \\u09a6\\u09bf\\u09af\\u09bc\\u09c7\\u099b\\u09bf\\u09b2\\u0964\",\"translation\":\"Earlier, on April 29, the High Court had granted him permanent bail.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:13:16\",\"last-update-date\":\"2026-12-22 04:13:16\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "Earlier, on April 29, the High Court had granted him permanent bail."
+  },
+  {
+   "id": "P13",
+   "service": "mymemory",
+   "endpoint": "https://api.mymemory.translated.net/get",
+   "utc": "2026-12-22T04:13:23Z",
+   "http": 200,
+   "input": "তবে, প্রাথমিকভাবে বাংলাদেশের কিছু গণমাধ্যমে তাকে সহকারী কৌশুলী হিসেবে উল্লেখ করা হলেও তিনি রাষ্ট্রের আইন কর্মকর্তা ছিলেন না বলে জানান মি. রাজ্জাক।",
+   "raw": "{\"responseData\":{\"translatedText\":\"However, Mr. Razzak stated that although some media outlets in Bangladesh initially referred to him as an Assistant Attorney General, he was not a legal officer of the state.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09a4\\u09ac\\u09c7, \\u09aa\\u09cd\\u09b0\\u09be\\u09a5\\u09ae\\u09bf\\u0995\\u09ad\\u09be\\u09ac\\u09c7 \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6\\u09c7\\u09b0 \\u0995\\u09bf\\u099b\\u09c1 \\u0997\\u09a3\\u09ae\\u09be\\u09a7\\u09cd\\u09af\\u09ae\\u09c7 \\u09a4\\u09be\\u0995\\u09c7 \\u09b8\\u09b9\\u0995\\u09be\\u09b0\\u09c0 \\u0995\\u09cc\\u09b6\\u09c1\\u09b2\\u09c0 \\u09b9\\u09bf\\u09b8\\u09c7\\u09ac\\u09c7 \\u0989\\u09b2\\u09cd\\u09b2\\u09c7\\u0996 \\u0995\\u09b0\\u09be \\u09b9\\u09b2\\u09c7\\u0993 \\u09a4\\u09bf\\u09a8\\u09bf \\u09b0\\u09be\\u09b7\\u09cd\\u099f\\u09cd\\u09b0\\u09c7\\u09b0 \\u0986\\u0987\\u09a8 \\u0995\\u09b0\\u09cd\\u09ae\\u0995\\u09b0\\u09cd\\u09a4\\u09be \\u099b\\u09bf\\u09b2\\u09c7\\u09a8 \\u09a8\\u09be \\u09ac\\u09b2\\u09c7 \\u099c\\u09be\\u09a8\\u09be\\u09a8 \\u09ae\\u09bf. \\u09b0\\u09be\\u099c\\u09cd\\u099c\\u09be\\u0995\\u0964\",\"translation\":\"However, Mr. Razzak stated that although some media outlets in Bangladesh initially referred to him as an Assistant Attorney General, he was not a legal officer of the state.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 04:13:24\",\"last-update-date\":\"2026-12-22 04:13:24\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+   "output": "However, Mr. Razzak stated that although some media outlets in Bangladesh initially referred to him as an Assistant Attorney General, he was not a legal officer of the state."
+  }
+ ]
+}

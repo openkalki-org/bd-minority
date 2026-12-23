@@ -1,0 +1,33 @@
+{
+ "model_id": "claude-opus-5-5 (Claude Opus 5.5)",
+ "harness": "Taurus Subrun, fresh context, tools Read+Write only, launched by PRESS run (parent)",
+ "runs": [
+  {
+   "role": "independent translator A (bn->en)",
+   "run_id": "4e108f77-0b18-4d3e-96e1-27861096ccc1",
+   "dispatched_utc": "2026-12-22T12:41:4xZ (input file written 12:41:40Z)",
+   "input": "fresh-input-bn-only.txt",
+   "output": "fresh-A-output.json",
+   "output_written_utc": "2026-12-22T12:42:34Z"
+  },
+  {
+   "role": "independent translator B (bn->en)",
+   "run_id": "38f79b8d-4f83-4637-9ed7-830150b000d6",
+   "dispatched_utc": "2026-12-22T12:41:4xZ (input file written 12:41:40Z)",
+   "input": "fresh-input-bn-only.txt",
+   "output": "fresh-B-output.json",
+   "output_written_utc": "2026-12-22T12:42:45Z"
+  },
+  {
+   "role": "back-translator C (our en->bn)",
+   "run_id": "56106a54-0c6e-4e29-856c-bc56773bfb11",
+   "dispatched_utc": "2026-12-22T12:52:2xZ (input file written 12:52:21Z)",
+   "input": "backtrans-input-en-only.txt",
+   "output": "backtrans-C-output.json",
+   "output_written_utc": "2026-12-22T12:52:47Z"
+  }
+ ],
+ "prompt_note": "A and B received identical task text: translate each string, give word-by-word gloss and notes on ambiguity/strength, 'e.g. does a phrase mean false vs not verified; who did what'. That example is a disclosed prompt lean towards the P1a issue found in check 1; it did not supply any English rendering. Neither saw the paper, record, our English, check 1, or each other's output. C saw only our six English strings, not the Bengali sources.",
+ "limitation": "Same model family as the drafting agents: independent of our English wording, not of model bias. Commercial MT services are the external check. No human Bengali reader has checked these items; the author does not read Bengali.",
+ "rerun": "python3 -I build_items.py (after re-fetching the three source copies listed in items-and-source-hashes.json into a dl/ dir; edit D path) -> items2.json; python3 -I mt2.py -> mt_raw2.json. Fresh-model runs: give a new model session only fresh-input-bn-only.txt / backtrans-input-en-only.txt with the task text quoted in TRANSLATION-CHECK-2.md."
+}

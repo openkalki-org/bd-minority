@@ -1,0 +1,158 @@
+[
+ {
+  "id": "Q1",
+  "translation": "Let the government investigate.",
+  "gloss": "সরকার=government | তদন্ত=investigation | করুক=let-do (3rd person imperative/jussive of করা)",
+  "ambiguity": "করুক is a 3rd-person imperative: 'let [the government] investigate' / 'the government should investigate'. It can read as a demand, a suggestion, or a deflection ('let them look into it'); tone is not fixed by the text alone."
+ },
+ {
+  "id": "Q2",
+  "translation": "If anyone tries to live in peace by driving us out, then this land will become Afghanistan, it will become Syria.",
+  "gloss": "কেউ=anyone/someone | যদি=if | আমাদের=us/our | উৎখাত=uprooting/eviction/ouster | করে=having-done (conjunctive participle) | শান্তিতে=in-peace | থাকার=of-staying/living | চেষ্টা=attempt | করেন=does (3rd person, honorific present) | তাহলে=then | এ=this | ভূমি=land | আফগানিস্তান=Afghanistan | হবে=will-become | সিরিয়া=Syria | হবে=will-become",
+  "ambiguity": "উৎখাত can be 'drive out', 'uproot', 'evict', 'oust' or 'eliminate'. 'উৎখাত করে' could be read sequentially ('having driven us out, tries to live in peace') or instrumentally ('by driving us out'). Honorific করেন with indefinite কেউ is a polite general form. 'Will become Afghanistan/Syria' can be read as a prediction or as a warning/threat; the text does not settle which."
+ },
+ {
+  "id": "Q3",
+  "translation": "as the instigator of the incident",
+  "gloss": "ঘটনার=of-the-incident | উসকানিদাতা=instigator (উসকানি=incitement/provocation + দাতা=giver) | হিসেবে=as",
+  "ambiguity": "উসকানিদাতা may be rendered 'instigator', 'inciter', 'provocateur' or 'abettor'; 'instigator' is the most neutral. ঘটনা = incident/event/occurrence. Fragment: no subject or verb, so who is so described and by whom is not given."
+ },
+ {
+  "id": "H1",
+  "translation": "Flag incident: sedition case against 19 people including Sanatan Jagaran Mancha spokesperson",
+  "gloss": "পতাকাকাণ্ড=flag-affair/incident (পতাকা=flag + কাণ্ড=affair) | সনাতন=Sanatan | জাগরণ=awakening (Jagaran) | মঞ্চের=of-platform (Mancha) | মুখপাত্রসহ=spokesperson-including | ১৯=19 | জনের=of-persons | বিরুদ্ধে=against | রাষ্ট্রদোহ=sedition [sic] | মামলা=case/lawsuit",
+  "ambiguity": "রাষ্ট্রদোহ appears to be a misspelling of রাষ্ট্রদ্রোহ ('sedition'/'treason against the state'). রাষ্ট্রদ্রোহ can be rendered 'sedition' or 'treason'; 'sedition' is the usual legal-English rendering. -কাণ্ড can be neutral ('incident', 'affair') or pejorative ('scandal', 'fiasco'). সনাতন জাগরণ মঞ্চ is an organisation name; could be translated ('Eternal [Dharma] Awakening Platform') but normally transliterated. মামলা = case (filed complaint), not necessarily charges framed."
+ },
+ {
+  "id": "H2",
+  "translation": "Chinmoy Das's bail stayed in sedition case",
+  "gloss": "রাষ্ট্রদ্রোহ=sedition | মামলায়=in-case | চিন্ময়=Chinmoy | দাসের=Das's | জামিন=bail | স্থগিত=stayed/suspended",
+  "ambiguity": "স্থগিত = 'stayed', 'suspended' or 'put on hold'; in legal context 'stayed' (an order granting bail is stayed) is standard. It does not by itself mean bail was cancelled or revoked. Headline has no verb or tense; the court is not named."
+ },
+ {
+  "id": "H3",
+  "translation": "Chinmoy named prime accused in charge sheet over lawyer Alif's murder",
+  "gloss": "আইনজীবী=lawyer | আলিফ=Alif | হত্যার=of-murder/killing | অভিযোগপত্রে=in-charge-sheet | প্রধান=chief/main | আসামি=accused | চিন্ময়=Chinmoy",
+  "ambiguity": "হত্যা = 'murder' or 'killing'; legal-neutral 'killing' is also possible. অভিযোগপত্র = 'charge sheet' (police final report recommending prosecution) — not an indictment or conviction. প্রধান আসামি = 'prime/main/principal accused'. Verb is implicit ('is/named')."
+ },
+ {
+  "id": "H4",
+  "translation": "Chinmoy Krishna transferred from Chattogram jail to Keraniganj",
+  "gloss": "চিন্ময়=Chinmoy | কৃষ্ণকে=Krishna (object marker -কে) | চট্টগ্রাম=Chattogram/Chittagong | কারাগার=prison/jail | থেকে=from | কেরাণীগঞ্জে=to-Keraniganj | স্থানান্তর=transfer",
+  "ambiguity": "Nominal headline (no finite verb); tense is implied past/recent. 'Keraniganj' here implies the prison there but the word 'prison' is not repeated. চট্টগ্রাম may be rendered Chattogram (current official) or Chittagong."
+ },
+ {
+  "id": "H5",
+  "translation": "Saffron flag incident in Chattogram: sedition case against 19 people",
+  "gloss": "চট্টগ্রামে=in-Chattogram | গেরুয়া=saffron/ochre | পতাকাকাণ্ড=flag-affair/incident | ১৯=19 | জনের=of-persons | বিরুদ্ধে=against | রাষ্ট্রদ্রোহ=sedition | মামলা=case",
+  "ambiguity": "গেরুয়া = saffron / ochre (colour associated with Hindu renunciants). -কাণ্ড: 'incident' vs 'affair/scandal'. রাষ্ট্রদ্রোহ: 'sedition' vs 'treason'. মামলা = case filed, not conviction."
+ },
+ {
+  "id": "H6",
+  "translation": "Hindu community holds mass rally in Chattogram over 8-point demand, announces long march towards Dhaka",
+  "gloss": "চট্টগ্রামে=in-Chattogram | ৮=8 | দফা=point/clause | দাবিতে=in-demand(of) | হিন্দু=Hindu | সম্প্রদায়ের=community's | গণসমাবেশ=mass-rally/gathering | ঢাকা=Dhaka | অভিমুখে=towards | লংমার্চের=of-long-march | ঘোষণা=announcement",
+  "ambiguity": "গণসমাবেশ = 'mass rally', 'mass gathering' or 'public rally'. '৮ দফা দাবিতে' = 'pressing an 8-point demand' / 'over an 8-point charter of demands'. 'Hindu community' is the headline's attribution; who organised is not specified. Nominal headline, no finite verb."
+ },
+ {
+  "id": "H7",
+  "translation": "Order to start trial of 39 people including Chinmoy",
+  "gloss": "চিন্ময়সহ=Chinmoy-including | ৩৯=39 | জনের=of-persons | বিচার=trial/judgment | শুরুর=of-beginning | আদেশ=order",
+  "ambiguity": "বিচার শুরুর আদেশ literally 'order of the start of trial'; in South Asian procedure this usually corresponds to charges being framed and trial commencing, but the text itself only says 'order to begin trial'. বিচার can also mean 'justice/adjudication'. Issuing court not named."
+ },
+ {
+  "id": "H8",
+  "translation": "Communal violence found to be true in 135 [cases]",
+  "gloss": "সাম্প্রদায়িক=communal/sectarian | সহিংসতার=of-violence | সত্যতা=truth/veracity/substantiation | ১৩৫টিতে=in-135 (classifier টি + locative তে)",
+  "ambiguity": "Elliptical: the noun counted (cases/complaints/incidents) is omitted. সত্যতা '(found) true', 'substantiated', 'verified', 'corroborated'. Who did the finding is not stated in the headline. সাম্প্রদায়িক = 'communal' (South Asian sense: religious-community based) or 'sectarian'."
+ },
+ {
+  "id": "H9",
+  "translation": "What is known about the identity of lawyer Saiful Islam Alif, killed in Chattogram, and about the incident",
+  "gloss": "চট্টগ্রামে=in-Chattogram | নিহত=killed/slain | আইনজীবী=lawyer | সাইফুল=Saiful | ইসলাম=Islam | আলিফের=Alif's | পরিচয়=identity/background | ও=and | ঘটনা=incident | সম্পর্কে=about | যা=what | জানা=known | যাচ্ছে=is-going (progressive passive: 'is being learned')",
+  "ambiguity": "নিহত = 'killed' (neutral; does not by itself say murdered). পরিচয় = 'identity', 'who he was', 'background/profile'. 'যা জানা যাচ্ছে' = 'what is known (so far)' / 'what we are learning' — the progressive implies information still emerging."
+ },
+ {
+  "id": "P1",
+  "translation": "Samakal, having carried out fact-finding on 296 of 981 complaints from 21 districts, found communal violence substantiated in 135. Thirty-eight complaints, including temple occupation and attacks, were not substantiated. The remaining 123 incidents arose from political disputes. The victims are office-holding Awami League leaders.",
+  "gloss": "সমকাল=Samakal (newspaper) | ২১=21 | জেলার=of-districts | ৯৮১=981 | অভিযোগের=of-complaints/allegations | ২৯৬টির=of-296 | তথ্যানুসন্ধান=fact-finding/inquiry | কর=do [sic, likely করে=having-done] | ১৩৫টিতে=in-135 | সাম্প্রদায়িক=communal | সহিংসতার=of-violence | সত্যতা=truth/substantiation | পেয়েছে=has-found | মন্দির=temple | দখল=occupation/seizure/grabbing | হামলাসহ=attack-including | ৩৮=38 | অভিযোগের=of-complaints | সত্যতা=truth | মেলেনি=was-not-found/did-not-tally | বাকি=remaining | ১২৩=123 | ঘটনা=incidents | রাজনৈতিক=political | বিরোধে=in/from-dispute | হয়েছে=happened | আক্রান্তরা=the-attacked/victims | আওয়ামী=Awami | লীগের=League's | পদধারী=post-holding | নেতা=leaders",
+  "ambiguity": "'কর' is almost certainly a typo or truncation of 'করে' (having done); read literally the sentence is ungrammatical. 'সমকাল' at the start could be the newspaper as subject (the paper did the fact-finding) or a source tag/dateline. অভিযোগ = 'complaints' or 'allegations'. সত্যতা পেয়েছে / সত্যতা মেলেনি = 'found substantiated' / 'not substantiated' (or 'true'/'not borne out'); 'not substantiated' does not necessarily mean proven false. দখল = 'occupation', 'seizure' or 'land-grabbing'. 'রাজনৈতিক বিরোধে হয়েছে' = 'arose from / occurred due to political disputes'. Scope of the final sentence is ambiguous: 'the victims' most naturally refers to the 123 political-dispute incidents, but could be read more broadly. পদধারী নেতা = 'office-bearing leaders' / 'leaders holding party posts'. The numbers 135+38+123 = 296."
+ },
+ {
+  "id": "P2",
+  "translation": "Why are the names of Awami League's Muslim leaders and activists who were attacked not on the list? Is the mere fact that Hindu leaders and activists were attacked minority persecution? To these questions, Manindra Kumar said, 'Let the government investigate. Not even a single act of communal violence is acceptable, after all.'",
+  "gloss": "আওয়ামী=Awami | লীগের=League's | আক্রান্ত=attacked | মুসলমান=Muslim | নেতাকর্মীর=of-leaders-and-workers | নাম=names | তালিকায়=in-list | নেই=is-not | কেন=why | হিন্দু=Hindu | নেতাকর্মী=leaders-and-workers | আক্রান্ত=attacked | হওয়াই=being-itself (হওয়া=being + emphatic ই) | কী=[question particle; lit. 'what'] | সংখ্যালঘু=minority | নির্যাতন=persecution/oppression | এসব=these | প্রশ্নে=on-questions | মনীন্দ্র=Manindra | কুমার=Kumar | বলেন=said (honorific) | সরকার=government | তদন্ত=investigation | করুক=let-do | একটি=one/a-single | সাম্প্রদায়িক=communal | সহিংসতাও=violence-even | তো=surely/after-all (emphatic particle) | গ্রহণযোগ্য=acceptable | নয়=is-not",
+  "ambiguity": "নেতাকর্মী = 'leaders and activists' / 'leaders and workers' (party cadres). 'হওয়াই কী' — standard Bengali yes/no particle is কি; কী usually means 'what'. Read as a yes/no question: 'Is the mere fact ... persecution?'; the emphatic ই gives 'merely/in itself'. নির্যাতন = 'persecution', 'oppression', 'abuse' or 'torture' depending on register; 'persecution' fits 'সংখ্যালঘু নির্যাতন'. The questions are posed by the reporter; the quote is the answer. তো adds emphasis ('surely', 'after all', 'even one... is not'); it may be left untranslated. 'Let the government investigate' see Q1 (demand vs deflection). 'একটি ... ও' = 'even one'."
+ },
+ {
+  "id": "P2b",
+  "translation": "However, the names of the ousted party's Muslim leaders and activists who were attacked are not on the list.",
+  "gloss": "যদিও=although/though | ক্ষমতাচ্যুত=deposed/ousted-from-power | দলের=party's | আক্রান্ত=attacked | মুসলমান=Muslim | নেতাকর্মীর=of-leaders-and-workers | নাম=names | নেই=is-not | তালিকায়=in-list",
+  "ambiguity": "যদিও normally 'although' introducing a subordinate clause; used here as a standalone sentence it works as 'However,' / 'Even so,' / 'Though,'. ক্ষমতাচ্যুত = 'ousted', 'deposed', 'toppled', 'removed from power' — which party is not named in this sentence. নেতাকর্মী = 'leaders and activists/workers'."
+ },
+ {
+  "id": "P3",
+  "translation": "Build a youth group in every area. We ourselves will guard our temples.",
+  "gloss": "এলাকায়=in-area | এলাকায়=in-area (reduplication = in each area) | একেকটা=one-each | যুব=youth | গোষ্ঠী=group | গড়ে=building (participle) | তুলুন=raise-up (honorific imperative; গড়ে তোলা=build/form) | আমাদের=our | দেবালয়=temple(s) (lit. abode of gods) | আমরা=we | পাহারা=guard/watch | দেব=will-give (পাহারা দেওয়া=to guard)",
+  "ambiguity": "গোষ্ঠী = 'group', 'band' or 'collective'; neutral, not inherently militant. পাহারা দেব = 'will guard', 'will keep watch over', 'will stand guard'. Repeated 'আমাদের ... আমরা' gives emphasis 'we ourselves'. দেবালয় may be singular or plural. Honorific imperative তুলুন addresses an audience politely ('please build')."
+ },
+ {
+  "id": "P4",
+  "translation": "This is a disciplined movement, not a political movement.",
+  "gloss": "এটা=this | সুশৃঙ্খল=disciplined/orderly (সু=good + শৃঙ্খল=order) | আন্দোলন=movement/agitation | রাজনৈতিক=political | আন্দোলন=movement | নয়=is-not",
+  "ambiguity": "সুশৃঙ্খল = 'disciplined', 'orderly' or 'well-organised'. আন্দোলন = 'movement', 'campaign', 'agitation' or 'protest'."
+ },
+ {
+  "id": "P5",
+  "translation": "A person named [name] filed the case late on Wednesday night at the city's Kotwali police station under sections 120(B)/124(A)/153(A)/109/34 of the Penal Code.",
+  "gloss": "[নাম]=[name] | নামের=named | এক=one/a | ব্যক্তি=person | বুধবার=Wednesday | গভীর=deep | রাতে=at-night | নগরীর=of-the-city | কোতোয়ালি=Kotwali | থানায়=at-police-station | দণ্ডিবিধির=of-Penal-Code [sic, for দণ্ডবিধির] | ১২০(খ)=120(B) | ১২৪(ক)=124(A) | ১৫৩(ক)=153(A) | ১০৯=109 | ৩৪=34 | ধারায়=under-sections | মামলাটি=the-case | দায়ের=filing | করেন=did (honorific)",
+  "ambiguity": "দণ্ডিবিধি is a misspelling of দণ্ডবিধি ('Penal Code'). Bengali letters খ and ক stand for sub-section letters B and A. 'গভীর রাতে' = 'late at night' / 'in the dead of night'; it may fall after midnight (i.e. early Thursday), not determinable from text. 'মামলাটি দায়ের করেন' = 'filed/lodged the case'. Kotwali is a proper name (police station), not translated."
+ },
+ {
+  "id": "P6",
+  "translation": "Although Chinmoy Krishna Brahmachari was not named in the case filed by lawyer Alif's father over that incident, the police made him the prime accused in the investigation report.",
+  "gloss": "ওই=that | ঘটনায়=in/over-incident | আইনজীবী=lawyer | আলিফের=Alif's | বাবার=father's | করা=filed (lit. done) | মামলায়=in-case | চিন্ময়=Chinmoy | কৃষ্ণ=Krishna | ব্রহ্মচারীর=Brahmachari's | নাম=name | না=not | থাকলেও=even-though-being (থাকা=be + -লেও concessive) | পুলিশ=police | তদন্ত=investigation | প্রতিবেদনে=in-report | তাকে=him | প্রধান=prime | আসামি=accused | করে=makes/made",
+  "ambiguity": "করে here is simple present used as narrative past ('made'). তদন্ত প্রতিবেদন = 'investigation report'; in context it may correspond to the charge sheet, but the text says 'investigation report'. প্রধান আসামি = 'prime/main/principal accused'. The concessive -লেও = 'although/even though'."
+ },
+ {
+  "id": "P7",
+  "translation": "He told bdnews24.com that he had been transferred to Keraniganj as part of a 'routine' process. \"This is a normal procedure. Any under-trial prisoner or convict can be transferred to any prison.\"",
+  "gloss": "বিডিনিউজ=bdnews | টোয়েন্টিফোর=twenty-four | ডটকমকে=to-dot-com (bdnews24.com) | তিনি=he/she (honorific) | বলেন=said | রুটিন=routine | প্রক্রিয়ার=of-process | অংশ=part | হিসেবে=as | তাকে=him/her | কেরাণীগঞ্জে=to-Keraniganj | স্থানান্তর=transfer | করা=done | হয়েছে=has-been | এটি=this | সাধারণ=normal/ordinary | প্রক্রিয়া=process/procedure | যেকোনো=any | হাজতি=under-trial-detainee | বা=or | কয়েদীকে=convicted-prisoner (object) | যেকোন=any | কারাগারে=to-prison | স্থানান্তর=transfer | করা=do | যায়=can-be (passive potential)",
+  "ambiguity": "তিনি and তাকে are gender-neutral (he/she; him/her); the speaker and the person transferred are different people, neither identified in the passage. হাজতি = detainee held in custody pending trial (under-trial prisoner); কয়েদী = convicted/sentenced prisoner — the pair together means 'any prisoner'. সাধারণ = 'normal', 'ordinary', 'standard'. 'করা হয়েছে' = 'has been/was transferred'."
+ },
+ {
+  "id": "P8",
+  "translation": "The charge sheet in the case, naming a total of 38 people as accused, has been submitted to the court. The prime accused in the case is Chinmoy Das Brahmachari.",
+  "gloss": "মোট=total | ৩৮=38 | জনকে=persons (object) | আসামি=accused | করে=having-made | মামলার=of-case | অভিযোগপত্র=charge-sheet | আদালতে=to/in-court | জমা=deposit/submission | দেওয়া=given | হয়েছে=has-been | মামলার=of-case | প্রধান=prime | আসামি=accused | চিন্ময়=Chinmoy | দাস=Das | ব্রহ্মচারী=Brahmachari",
+  "ambiguity": "অভিযোগপত্র = 'charge sheet' (police report), not an indictment. 'জমা দেওয়া হয়েছে' = 'has been submitted/filed'; submission is not acceptance by the court. Who submitted is not stated (passive)."
+ },
+ {
+  "id": "P9",
+  "translation": "Court sources said that among those accused of Saiful's murder, [name 1], [name 2] and [name 3] have given confessional statements in court. These state that [name 2] struck the lawyer twice on the neck with a boti, and [name 1] hacked him with a kirich.",
+  "gloss": "আদালত=court | সূত্র=source(s) | জানায়=informs/said | সাইফুল=Saiful | হত্যার=of-murder | আসামিদের=of-accused | মধ্যে=among | [নাম ১]=[name 1] | [নাম ২]=[name 2] | ও=and | [নাম ৩]=[name 3] | আদালতে=in-court | স্বীকারোক্তিমূলক=confessional | জবানবন্দি=statement/deposition | দিয়েছেন=have-given | এতে=in-this | উল্লেখ=mention | করা=done | হয়=is | আইনজীবীর=lawyer's | ঘাড়ে=on-neck | বঁটি=boti (fixed curved blade) | দিয়ে=with | দুটি=two | কোপ=chop/blow | দেন=gives/gave | [নাম ২]=[name 2] | আর=and | কিরিচ=kirich (short sword/machete) | দিয়ে=with | কোপান=hacks/hacked | [নাম ১]=[name 1]",
+  "ambiguity": "জানায় is present form used for past reporting ('said'). স্বীকারোক্তিমূলক জবানবন্দি = 'confessional statement' (recorded before a magistrate); it is an accused's statement, not a finding of guilt. ঘাড় = 'neck' / 'nape' / back of neck-shoulder. বঁটি = a curved blade mounted on a base used for cutting in kitchens; 'boti' is usually kept with a gloss. কিরিচ = 'kirich', a short sword/large knife; 'machete' is an approximation. কোপ/কোপানো = 'chop', 'hack', 'strike with a blade'. The second verb কোপান has no count, so number of blows by [name 1] is unspecified."
+ },
+ {
+  "id": "P10",
+  "translation": "Later, after the complainant filed a naraji (objection) petition, on 25 August of the same year the court accepted the charge sheet against 39 people including the accused [name].",
+  "gloss": "পরে=later | বাদী=complainant/plaintiff | নারাজি=naraji (objection/no-confidence petition) | দিলে=upon-giving/when-gave (conditional -লে) | একই=same | বছরের=of-year | ২৫=25 | আগস্ট=August | আদালত=court | আসামি=accused | [নাম]সহ=[name]-including | ৩৯=39 | জনের=of-persons | বিরুদ্ধে=against | অভিযোগপত্র=charge-sheet | গ্রহণ=acceptance | করেন=did (honorific)",
+  "ambiguity": "নারাজি (naraji) is a complainant's objection petition against a police report; rendered as 'naraji petition', 'objection petition' or 'no-confidence petition'. -লে (দিলে) can be temporal ('when/after') or conditional; here temporal. The text does not say whether the 39-person charge sheet is the same as an earlier one or a fresh one after the naraji. 'Same year' is not specified in this passage. অভিযোগপত্র গ্রহণ = 'accepted/took cognisance of the charge sheet'."
+ },
+ {
+  "id": "P11",
+  "translation": "Under tight security, at around 9:45 a.m., 23 accused in this case, including Chinmoy, were produced in court from Chattogram prison. The remaining 16 accused in the case are absconding.",
+  "gloss": "কড়া=tight/strict | নিরাপত্তার=of-security | মধ্য=middle | দিয়ে=through (amid) | সকাল=morning | পৌনে=quarter-to | ১০টার=of-10-o'clock | দিকে=around | চিন্ময়সহ=Chinmoy-including | এই=this | মামলার=of-case | ২৩=23 | আসামিকে=accused (object) | চট্টগ্রাম=Chattogram | কারাগার=prison | থেকে=from | আদালতে=to-court | হাজির=present | করা=made | হয়=is (narrative past) | মামলার=of-case | বাকি=remaining | ১৬=16 | জন=persons | পলাতক=absconding/fugitive",
+  "ambiguity": "পৌনে ১০টা = 'quarter to ten' (9:45). হাজির করা হয় = 'were produced/brought before' the court (present tense used as narrative past). পলাতক = 'absconding', 'fugitive', 'at large'. 'বাকি ১৬ জন' is literally 'remaining 16 persons' (of the case); 23+16 = 39."
+ },
+ {
+  "id": "P12",
+  "translation": "Earlier, on 29 April, the High Court had granted him permanent bail.",
+  "gloss": "এর=of-this | আগে=before (earlier) | ২৯=29 | এপ্রিল=April | হাইকোর্ট=High-Court | তাকে=him/her | স্থায়ী=permanent | জামিন=bail | দিয়েছিল=had-given",
+  "ambiguity": "স্থায়ী জামিন = 'permanent bail' (bail until disposal of the case, as opposed to interim/ad-interim bail); a literal 'permanent bail' may mislead non-South-Asian readers. তাকে is gender-neutral. The year is not stated. 'দিয়েছিল' is past perfect ('had granted')."
+ },
+ {
+  "id": "P13",
+  "translation": "However, although some Bangladeshi media initially described him as an assistant prosecutor, Mr Razzak said he was not a law officer of the state.",
+  "gloss": "তবে=however | প্রাথমিকভাবে=initially | বাংলাদেশের=of-Bangladesh | কিছু=some | গণমাধ্যমে=in-media | তাকে=him/her | সহকারী=assistant | কৌশুলী=counsel/prosecutor | হিসেবে=as | উল্লেখ=mention | করা=done | হলেও=although-was (concessive) | তিনি=he/she | রাষ্ট্রের=of-the-state | আইন=law | কর্মকর্তা=officer | ছিলেন=was (honorific) | না=not | বলে=saying (quotative) | জানান=informs/said (honorific) | মি.=Mr | রাজ্জাক=Razzak",
+  "ambiguity": "সহকারী কৌশুলী = 'assistant counsel' or 'assistant (public) prosecutor'; কৌশুলী alone is 'counsel/pleader', the state/prosecution sense is implied. রাষ্ট্রের আইন কর্মকর্তা = 'law officer of the state' (government-appointed lawyer). Scope: the quotative বলে most naturally covers only 'he was not a law officer of the state'; the concessive clause about media reports is likely the reporter's framing, though it could be read as part of Razzak's statement. তিনি/তাকে are gender-neutral; whether তিনি refers to the same person as তাকে (the person described) is the natural reading, not Razzak himself."
+ }
+]

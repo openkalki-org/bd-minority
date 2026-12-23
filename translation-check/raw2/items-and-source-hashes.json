@@ -1,0 +1,145 @@
+{
+ "built_utc": "2026-12-22T12:41:35Z",
+ "sources": {
+  "S-156": {
+   "record_url": "https://samakal.com/bangladesh/article/269971/",
+   "archive_url": "https://web.archive.org/web/20260924234314/https://samakal.com/bangladesh/article/269971",
+   "copy_fetched_from": "https://web.archive.org/web/20260924234314id_/https://samakal.com/bangladesh/article/269971",
+   "file": "sam.html",
+   "bytes": 20226,
+   "sha256_now": "70e63dc43f66ab61b122dcf39553383aedbb2f9b5c3d06544acbd2e6e6f7c7af",
+   "sha256_record": "70e63dc43f66ab61b122dcf39553383aedbb2f9b5c3d06544acbd2e6e6f7c7af",
+   "match": true
+  },
+  "S-183": {
+   "record_url": "https://www.prothomalo.com/bangladesh/district/jp9q1zmewi",
+   "archive_url": "https://web.archive.org/web/20261218000531/https://www.prothomalo.com/bangladesh/district/jp9q1zmewi",
+   "copy_fetched_from": "https://www.prothomalo.com/bangladesh/district/jp9q1zmewi",
+   "file": "pa2024a.live.html",
+   "bytes": 2923057,
+   "sha256_now": "22560f70216a220eb006c2cb7478743a66e1bdb6da550aa01037fd2997482857",
+   "sha256_record": "22560f70216a220eb006c2cb7478743a66e1bdb6da550aa01037fd2997482857",
+   "match": true
+  },
+  "S-189": {
+   "record_url": "https://www.prothomalo.com/bangladesh/district/yo1e860cwt",
+   "archive_url": "https://web.archive.org/web/20261218000409/https://www.prothomalo.com/bangladesh/district/yo1e860cwt",
+   "copy_fetched_from": "https://www.prothomalo.com/bangladesh/district/yo1e860cwt",
+   "file": "pa2026a.live.html",
+   "bytes": 2912632,
+   "sha256_now": "49905cb1180755e76289eb67c2f4946658fe45c5c0ee8547e59aae6b94291761",
+   "sha256_record": "49905cb1180755e76289eb67c2f4946658fe45c5c0ee8547e59aae6b94291761",
+   "match": true
+  }
+ },
+ "items": [
+  {
+   "id": "P1",
+   "source": "S-156",
+   "bn_exact": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+   "verbatim_in_copy": true,
+   "bn_sent": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+   "bn_sent_sha256": "01e65a696891c830b61daf1481ecbb438cc8952e5e1521f734d92b33a1177108",
+   "redactions": 0
+  },
+  {
+   "id": "P1-sel-a",
+   "source": "S-156",
+   "bn_exact": "ঐক্য পরিষদের পরিসংখ্যান অনুযায়ী, পঞ্চগড়ে ৮৭টি সাম্প্রদায়িক সহিংসতার ঘটনা ঘটেছে। সমকাল ১০টি ঘটনার অনুসন্ধান করেছে।",
+   "verbatim_in_copy": true,
+   "bn_sent": "ঐক্য পরিষদের পরিসংখ্যান অনুযায়ী, পঞ্চগড়ে ৮৭টি সাম্প্রদায়িক সহিংসতার ঘটনা ঘটেছে। সমকাল ১০টি ঘটনার অনুসন্ধান করেছে।",
+   "bn_sent_sha256": "33da5aa33eea57d7e5809de4df5fee1a337f653d9123bbf7311561686e04235f",
+   "redactions": 0
+  },
+  {
+   "id": "P1-sel-b",
+   "source": "S-156",
+   "bn_exact": "ঐক্য পরিষদের তালিকা অনুযায়ী লালমনিরহাটে ৪৪টি হামলা হয়েছে। সমকাল ১০টি ঘটনা অনুসন্ধান করেছে।",
+   "verbatim_in_copy": true,
+   "bn_sent": "ঐক্য পরিষদের তালিকা অনুযায়ী লালমনিরহাটে ৪৪টি হামলা হয়েছে। সমকাল ১০টি ঘটনা অনুসন্ধান করেছে।",
+   "bn_sent_sha256": "d0d6892248e10b27d2b483e4f4c0e4fad181f77e3eb4a1ff24dd31bf7452b057",
+   "redactions": 0
+  },
+  {
+   "id": "P1-sel-c",
+   "source": "S-156",
+   "bn_exact": "বগুড়ায় ৪২টি ঘটনা রয়েছে তালিকায়। সমকাল সব অনুসন্ধান করে ২৯ ঘটনার সত্যতা পেয়েছে।",
+   "verbatim_in_copy": true,
+   "bn_sent": "বগুড়ায় ৪২টি ঘটনা রয়েছে তালিকায়। সমকাল সব অনুসন্ধান করে ২৯ ঘটনার সত্যতা পেয়েছে।",
+   "bn_sent_sha256": "d9a1d78bc8b3e0cc4a555a8cb2c3cd91adeb0fb6f4e0c57b684fa6bf9aa2dfcc",
+   "redactions": 0
+  },
+  {
+   "id": "P1-sel-d",
+   "source": "S-156",
+   "bn_exact": "চট্টগ্রামের ১৩ ঘটনার সবক’টির অনুসন্ধান করে দুটির সত্যতা পেয়েছে সমকাল।",
+   "verbatim_in_copy": true,
+   "bn_sent": "চট্টগ্রামের ১৩ ঘটনার সবক’টির অনুসন্ধান করে দুটির সত্যতা পেয়েছে সমকাল।",
+   "bn_sent_sha256": "541faf608a6b280195d23f0cab3de9b19741819e28883eb39e068db8680b65b0",
+   "redactions": 0
+  },
+  {
+   "id": "P2-ctx",
+   "source": "S-156",
+   "bn_exact": "(contains private/role-holder names; redacted form sent; exact string verified in copy)",
+   "verbatim_in_copy": true,
+   "bn_sent": "সাম্প্রদায়িক সহিংসতার ব্যাখ্যা কী, তা ঐক্য পরিষদের তথ্য সংগ্রহ ও মনিটরিং সেলের সদস্য সচিব [নাম]-এর কাছে জানতে চেয়েছিল সমকাল।",
+   "bn_sent_sha256": "5df95e296924bf91776f59e4b18c78b1c161904ba5ae14dcd2a0c2aeb124104a",
+   "redactions": 1
+  },
+  {
+   "id": "P2",
+   "source": "S-156",
+   "bn_exact": "(contains private/role-holder names; redacted form sent; exact string verified in copy)",
+   "verbatim_in_copy": true,
+   "bn_sent": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে [নাম] বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+   "bn_sent_sha256": "20a4025fc8d23f0d1329eb419f52ed562e44109426cf44747eaaab0262323dd2",
+   "redactions": 1
+  },
+  {
+   "id": "Q1",
+   "source": "S-156",
+   "bn_exact": "সরকার তদন্ত করুক",
+   "verbatim_in_copy": true,
+   "bn_sent": "সরকার তদন্ত করুক",
+   "bn_sent_sha256": "7487ba3c9cc9ef6e3bcacd945751e7dc782a0c132d36d8f3a5bf63b6a9b50233",
+   "redactions": 0
+  },
+  {
+   "id": "Q2",
+   "source": "S-183",
+   "bn_exact": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+   "verbatim_in_copy": true,
+   "bn_sent": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+   "bn_sent_sha256": "4cca26a01d8e78cce80008d7c611b24ff905885d2dd63deae4d9d20c849ccf35",
+   "redactions": 0
+  },
+  {
+   "id": "Q3",
+   "source": "S-189",
+   "bn_exact": "ঘটনার উসকানিদাতা হিসেবে",
+   "verbatim_in_copy": true,
+   "bn_sent": "ঘটনার উসকানিদাতা হিসেবে",
+   "bn_sent_sha256": "95e9ca0c7ae61dadfaca523e9640a8da6894861186b99ad3329849ec4836acbf",
+   "redactions": 0
+  },
+  {
+   "id": "Q3-sent",
+   "source": "S-189",
+   "bn_exact": "ঘটনার উসকানিদাতা হিসেবে চিন্ময়কে এই মামলার আসামি করা হয়।",
+   "verbatim_in_copy": true,
+   "bn_sent": "ঘটনার উসকানিদাতা হিসেবে চিন্ময়কে এই মামলার আসামি করা হয়।",
+   "bn_sent_sha256": "aa5a28a809b398f282eb6a38214921df3d8e061d5d65c262fa52f2c70bd03d7a",
+   "redactions": 0
+  },
+  {
+   "id": "Q3-ctx",
+   "source": "S-189",
+   "bn_exact": "(contains private/role-holder names; redacted form sent; exact string verified in copy)",
+   "verbatim_in_copy": true,
+   "bn_sent": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন।",
+   "bn_sent_sha256": "3c06ce42552a0491b001d75d44c4b4be42c9bac34900bd0fc4a1a447f17f8efa",
+   "redactions": 3
+  }
+ ]
+}

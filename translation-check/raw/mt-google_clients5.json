@@ -1,0 +1,268 @@
+{
+ "service": "google_clients5",
+ "endpoint": "https://clients5.google.com/translate_a/t",
+ "note": "Google Translate via the public Chrome-dictionary endpoint clients5.google.com/translate_a/t (client=dict-chrome-ex); translate.googleapis.com returns a block page to this IP.",
+ "run_by": "PRESS agent (Claude Opus 5.5), script [internal path] (copy: translation-check/mt.py)",
+ "records": [
+  {
+   "id": "Q1",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:09:44Z",
+   "http": 200,
+   "input": "সরকার তদন্ত করুক",
+   "raw": "[\"Let the government investigate\"]",
+   "output": "Let the government investigate"
+  },
+  {
+   "id": "Q2",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:09:52Z",
+   "http": 200,
+   "input": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+   "raw": "[\"If someone tries to overthrow us and live in peace, then this land will become Afghanistan, Syria.\"]",
+   "output": "If someone tries to overthrow us and live in peace, then this land will become Afghanistan, Syria."
+  },
+  {
+   "id": "Q3",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:10:00Z",
+   "http": 200,
+   "input": "ঘটনার উসকানিদাতা হিসেবে",
+   "raw": "[\"As the instigator of the incident\"]",
+   "output": "As the instigator of the incident"
+  },
+  {
+   "id": "H1",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:10:08Z",
+   "http": 200,
+   "input": "পতাকাকাণ্ড: সনাতন জাগরণ মঞ্চের মুখপাত্রসহ ১৯ জনের বিরুদ্ধে রাষ্ট্রদোহ মামলা",
+   "raw": "[\"Flag scandal: Sedition case against 19 people including spokesperson of Sanatan Jagran Manch\"]",
+   "output": "Flag scandal: Sedition case against 19 people including spokesperson of Sanatan Jagran Manch"
+  },
+  {
+   "id": "H2",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:10:17Z",
+   "http": 200,
+   "input": "রাষ্ট্রদ্রোহ মামলায় চিন্ময় দাসের জামিন স্থগিত",
+   "raw": "[\"Bail of Chinmoy Das suspended in sedition case\"]",
+   "output": "Bail of Chinmoy Das suspended in sedition case"
+  },
+  {
+   "id": "H3",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:10:25Z",
+   "http": 200,
+   "input": "আইনজীবী আলিফ হত্যার অভিযোগপত্রে প্রধান আসামি চিন্ময়",
+   "raw": "[\"Chinmoy is the main accused in the chargesheet for the murder of lawyer Alif\"]",
+   "output": "Chinmoy is the main accused in the chargesheet for the murder of lawyer Alif"
+  },
+  {
+   "id": "H4",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:10:38Z",
+   "http": 200,
+   "input": "চিন্ময় কৃষ্ণকে চট্টগ্রাম কারাগার থেকে কেরাণীগঞ্জে স্থানান্তর",
+   "raw": "[\"Transfer of Chinmoy Krishna from Chittagong Jail to Keraniganj\"]",
+   "output": "Transfer of Chinmoy Krishna from Chittagong Jail to Keraniganj"
+  },
+  {
+   "id": "H5",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:10:47Z",
+   "http": 200,
+   "input": "চট্টগ্রামে গেরুয়া পতাকাকাণ্ড: ১৯ জনের বিরুদ্ধে রাষ্ট্রদ্রোহ মামলা",
+   "raw": "[\"Ocher flag incident in Chittagong: Sedition case against 19 people\"]",
+   "output": "Ocher flag incident in Chittagong: Sedition case against 19 people"
+  },
+  {
+   "id": "H6",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:10:55Z",
+   "http": 200,
+   "input": "চট্টগ্রামে ৮ দফা দাবিতে হিন্দু সম্প্রদায়ের গণসমাবেশ, ঢাকা অভিমুখে লংমার্চের ঘোষণা",
+   "raw": "[\"Mass gathering of Hindu community in Chittagong for 8-point demand, announcement of long march towards Dhaka\"]",
+   "output": "Mass gathering of Hindu community in Chittagong for 8-point demand, announcement of long march towards Dhaka"
+  },
+  {
+   "id": "H7",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:11:03Z",
+   "http": 200,
+   "input": "চিন্ময়সহ ৩৯ জনের বিচার শুরুর আদেশ",
+   "raw": "[\"Order to start trial of 39 people including Chinmoy\"]",
+   "output": "Order to start trial of 39 people including Chinmoy"
+  },
+  {
+   "id": "H8",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:11:11Z",
+   "http": 200,
+   "input": "সাম্প্রদায়িক সহিংসতার সত্যতা ১৩৫টিতে",
+   "raw": "[\"The fact of communal violence in 135\"]",
+   "output": "The fact of communal violence in 135"
+  },
+  {
+   "id": "H9",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:11:20Z",
+   "http": 200,
+   "input": "চট্টগ্রামে নিহত আইনজীবী সাইফুল ইসলাম আলিফের পরিচয় ও ঘটনা সম্পর্কে যা জানা যাচ্ছে",
+   "raw": "[\"What is known about the identity and incident of the lawyer Saiful Islam Alif who was killed in Chittagong\"]",
+   "output": "What is known about the identity and incident of the lawyer Saiful Islam Alif who was killed in Chittagong"
+  },
+  {
+   "id": "P1",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:11:28Z",
+   "http": 200,
+   "input": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+   "raw": "[\"Samakal's investigation of 296 out of 981 complaints in 21 districts found evidence of communal violence in 135 cases. The truth of 38 allegations including temple encroachment and attack was not found. The remaining 123 incidents were due to political disputes. The victims are incumbent leaders of Awami League.\"]",
+   "output": "Samakal's investigation of 296 out of 981 complaints in 21 districts found evidence of communal violence in 135 cases. The truth of 38 allegations including temple encroachment and attack was not found. The remaining 123 incidents were due to political disputes. The victims are incumbent leaders of Awami League."
+  },
+  {
+   "id": "P2",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:11:37Z",
+   "http": 200,
+   "input": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে মনীন্দ্র কুমার বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+   "raw": "[\"Why is the name of Awami League Muslim leaders and activists not in the list? Manindra Kumar said to these questions, \\\"Let the government do an investigation.\\\" Even a communal violence is not acceptable.\"]",
+   "output": "Why is the name of Awami League Muslim leaders and activists not in the list? Manindra Kumar said to these questions, \"Let the government do an investigation.\" Even a communal violence is not acceptable."
+  },
+  {
+   "id": "P2b",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:11:46Z",
+   "http": 200,
+   "input": "যদিও ক্ষমতাচ্যুত দলের আক্রান্ত মুসলমান নেতাকর্মীর নাম নেই তালিকায়।",
+   "raw": "[\"Although the name of the affected Muslim activists of the ousted party is not in the list.\"]",
+   "output": "Although the name of the affected Muslim activists of the ousted party is not in the list."
+  },
+  {
+   "id": "P3",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:11:54Z",
+   "http": 200,
+   "input": "এলাকায় এলাকায় একেকটা যুব গোষ্ঠী গড়ে তুলুন। আমাদের দেবালয় আমরা পাহারা দেব।",
+   "raw": "[\"Build youth groups in each area. We will guard our temple.\"]",
+   "output": "Build youth groups in each area. We will guard our temple."
+  },
+  {
+   "id": "P4",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:12:01Z",
+   "http": 200,
+   "input": "এটা সুশৃঙ্খল আন্দোলন, রাজনৈতিক আন্দোলন নয়।",
+   "raw": "[\"It is a disciplined movement, not a political movement.\"]",
+   "output": "It is a disciplined movement, not a political movement."
+  },
+  {
+   "id": "P5",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:12:09Z",
+   "http": 200,
+   "input": "[নাম] নামের এক ব্যক্তি বুধবার গভীর রাতে নগরীর কোতোয়ালি থানায় দণ্ডিবিধির ১২০(খ)/ ১২৪(ক)/ ১৫৩(ক)/ ১০৯/৩৪ ধারায় মামলাটি দায়ের করেন।",
+   "raw": "[\"A person named [Name] filed the case under section 120(b)\\/124(a)\\/153(a)\\/109\\/34 of the Penal Code at the city's Kotwali police station on Wednesday late night.\"]",
+   "output": "A person named [Name] filed the case under section 120(b)/124(a)/153(a)/109/34 of the Penal Code at the city's Kotwali police station on Wednesday late night."
+  },
+  {
+   "id": "P6",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:12:18Z",
+   "http": 200,
+   "input": "ওই ঘটনায় আইনজীবী আলিফের বাবার করা মামলায় চিন্ময় কৃষ্ণ ব্রহ্মচারীর নাম না থাকলেও পুলিশ তদন্ত প্রতিবেদনে তাকে প্রধান আসামি করে।",
+   "raw": "[\"In the case filed by lawyer Alif's father, Chinmoy Krishna Brahmachari was not named in the police investigation report but made him the main accused.\"]",
+   "output": "In the case filed by lawyer Alif's father, Chinmoy Krishna Brahmachari was not named in the police investigation report but made him the main accused."
+  },
+  {
+   "id": "P7",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:12:28Z",
+   "http": 200,
+   "input": "বিডিনিউজ টোয়েন্টিফোর ডটকমকে তিনি বলেন, ‘রুটিন’ প্রক্রিয়ার অংশ হিসেবে তাকে কেরাণীগঞ্জে স্থানান্তর করা হয়েছে। “এটি সাধারণ প্রক্রিয়া। যেকোনো হাজতি বা কয়েদীকে যেকোন কারাগারে স্থানান্তর করা যায়।”",
+   "raw": "[\"He told bdnews24.com that he was transferred to Keraniganj as part of the 'routine' process. \\\"This is the normal process. Any arrestee or prisoner can be transferred to any jail.\\\"\"]",
+   "output": "He told bdnews24.com that he was transferred to Keraniganj as part of the 'routine' process. \"This is the normal process. Any arrestee or prisoner can be transferred to any jail.\""
+  },
+  {
+   "id": "P8",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:12:38Z",
+   "http": 200,
+   "input": "মোট ৩৮ জনকে আসামি করে মামলার অভিযোগপত্র আদালতে জমা দেওয়া হয়েছে। মামলার প্রধান আসামি চিন্ময় দাস ব্রহ্মচারী।",
+   "raw": "[\"A total of 38 accused have been submitted to the court in the charge sheet of the case. The main accused in the case is Chinmoy Das Brahmachari.\"]",
+   "output": "A total of 38 accused have been submitted to the court in the charge sheet of the case. The main accused in the case is Chinmoy Das Brahmachari."
+  },
+  {
+   "id": "P9",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:12:47Z",
+   "http": 200,
+   "input": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন। এতে উল্লেখ করা হয়, আইনজীবীর ঘাড়ে বঁটি দিয়ে দুটি কোপ দেন [নাম ২]; আর কিরিচ দিয়ে কোপান [নাম ১]।",
+   "raw": "[\"According to court sources, [name 1], [name 2] and [name 3] among the accused in Saiful's murder have given a confessional statement in the court. It mentions that the lawyer's neck is tied with a noose and given two kopecks [name 2]; And Kopan [name 1] with kirich.\"]",
+   "output": "According to court sources, [name 1], [name 2] and [name 3] among the accused in Saiful's murder have given a confessional statement in the court. It mentions that the lawyer's neck is tied with a noose and given two kopecks [name 2]; And Kopan [name 1] with kirich."
+  },
+  {
+   "id": "P10",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:12:56Z",
+   "http": 200,
+   "input": "পরে বাদী নারাজি দিলে একই বছরের ২৫ আগস্ট আদালত আসামি [নাম]সহ ৩৯ জনের বিরুদ্ধে অভিযোগপত্র গ্রহণ করেন।",
+   "raw": "[\"Later, when the plaintiff objected, on August 25 of the same year, the court accepted the charge sheet against 39 people including the accused [name].\"]",
+   "output": "Later, when the plaintiff objected, on August 25 of the same year, the court accepted the charge sheet against 39 people including the accused [name]."
+  },
+  {
+   "id": "P11",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:13:04Z",
+   "http": 200,
+   "input": "কড়া নিরাপত্তার মধ্য দিয়ে সকাল পৌনে ১০টার দিকে চিন্ময়সহ এই মামলার ২৩ আসামিকে চট্টগ্রাম কারাগার থেকে আদালতে হাজির করা হয়। মামলার বাকি ১৬ জন পলাতক।",
+   "raw": "[\"The 23 accused in this case, including Chinmoy, were brought to the court from the Chittagong jail at around 10:15 am through tight security. The remaining 16 people in the case are absconding.\"]",
+   "output": "The 23 accused in this case, including Chinmoy, were brought to the court from the Chittagong jail at around 10:15 am through tight security. The remaining 16 people in the case are absconding."
+  },
+  {
+   "id": "P12",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:13:13Z",
+   "http": 200,
+   "input": "এর আগে ২৯ এপ্রিল হাইকোর্ট তাকে স্থায়ী জামিন দিয়েছিল।",
+   "raw": "[\"Earlier on April 29, the High Court had granted him permanent bail.\"]",
+   "output": "Earlier on April 29, the High Court had granted him permanent bail."
+  },
+  {
+   "id": "P13",
+   "service": "google_clients5",
+   "endpoint": "https://clients5.google.com/translate_a/t",
+   "utc": "2026-12-22T04:13:21Z",
+   "http": 200,
+   "input": "তবে, প্রাথমিকভাবে বাংলাদেশের কিছু গণমাধ্যমে তাকে সহকারী কৌশুলী হিসেবে উল্লেখ করা হলেও তিনি রাষ্ট্রের আইন কর্মকর্তা ছিলেন না বলে জানান মি. রাজ্জাক।",
+   "raw": "[\"However, initially some media in Bangladesh referred to him as an assistant counselor, but he was not a law officer of the state, said Mr. Razzaq.\"]",
+   "output": "However, initially some media in Bangladesh referred to him as an assistant counselor, but he was not a law officer of the state, said Mr. Razzaq."
+  }
+ ]
+}

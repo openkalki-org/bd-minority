@@ -1,0 +1,482 @@
+[
+ {
+  "id": "P1",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:01Z",
+  "http": 200,
+  "input": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+  "raw": "[\"Samakal's investigation of 296 out of 981 complaints in 21 districts found evidence of communal violence in 135 cases. The truth of 38 allegations including temple encroachment and attack was not found. The remaining 123 incidents were due to political disputes. The victims are incumbent leaders of Awami League.\"]",
+  "output": "Samakal's investigation of 296 out of 981 complaints in 21 districts found evidence of communal violence in 135 cases. The truth of 38 allegations including temple encroachment and attack was not found. The remaining 123 incidents were due to political disputes. The victims are incumbent leaders of Awami League."
+ },
+ {
+  "id": "P1",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:53:02Z",
+  "http": 200,
+  "input": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+  "raw": "{\"responseData\":{\"translatedText\":\"Samakal investigated 296 out of 981 complaints from 21 districts and found evidence of communal violence in 135 cases. 38 allegations, including temple takeovers and attacks, could not be verified. The remaining 123 incidents were due to political rivalry. The victims were leaders holding positions in the Awami League.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09b8\\u09ae\\u0995\\u09be\\u09b2 \\u09e8\\u09e7 \\u099c\\u09c7\\u09b2\\u09be\\u09b0 \\u09ef\\u09ee\\u09e7 \\u0985\\u09ad\\u09bf\\u09af\\u09cb\\u0997\\u09c7\\u09b0 \\u09e8\\u09ef\\u09ec\\u099f\\u09bf\\u09b0 \\u09a4\\u09a5\\u09cd\\u09af\\u09be\\u09a8\\u09c1\\u09b8\\u09a8\\u09cd\\u09a7\\u09be\\u09a8 \\u0995\\u09b0 \\u09e7\\u09e9\\u09eb\\u099f\\u09bf\\u09a4\\u09c7 \\u09b8\\u09be\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09bf\\u0995 \\u09b8\\u09b9\\u09bf\\u0982\\u09b8\\u09a4\\u09be\\u09b0 \\u09b8\\u09a4\\u09cd\\u09af\\u09a4\\u09be \\u09aa\\u09c7\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964 \\u09ae\\u09a8\\u09cd\\u09a6\\u09bf\\u09b0 \\u09a6\\u0996\\u09b2, \\u09b9\\u09be\\u09ae\\u09b2\\u09be\\u09b8\\u09b9 \\u09e9\\u09ee \\u0985\\u09ad\\u09bf\\u09af\\u09cb\\u0997\\u09c7\\u09b0 \\u09b8\\u09a4\\u09cd\\u09af\\u09a4\\u09be \\u09ae\\u09c7\\u09b2\\u09c7\\u09a8\\u09bf\\u0964 \\u09ac\\u09be\\u0995\\u09bf \\u09e7\\u09e8\\u09e9 \\u0998\\u099f\\u09a8\\u09be \\u09b0\\u09be\\u099c\\u09a8\\u09c8\\u09a4\\u09bf\\u0995 \\u09ac\\u09bf\\u09b0\\u09cb\\u09a7\\u09c7 \\u09b9\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964 \\u0986\\u0995\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09a4\\u09b0\\u09be \\u0986\\u0993\\u09af\\u09bc\\u09be\\u09ae\\u09c0 \\u09b2\\u09c0\\u0997\\u09c7\\u09b0 \\u09aa\\u09a6\\u09a7\\u09be\\u09b0\\u09c0 \\u09a8\\u09c7\\u09a4\\u09be\\u0964\",\"translation\":\"Samakal investigated 296 out of 981 complaints from 21 districts and found evidence of communal violence in 135 cases. 38 allegations, including temple takeovers and attacks, could not be verified. The remaining 123 incidents were due to political rivalry. The victims were leaders holding positions in the Awami League.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:53:03\",\"last-update-date\":\"2026-12-22 12:53:03\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "Samakal investigated 296 out of 981 complaints from 21 districts and found evidence of communal violence in 135 cases. 38 allegations, including temple takeovers and attacks, could not be verified. The remaining 123 incidents were due to political rivalry. The victims were leaders holding positions in the Awami League."
+ },
+ {
+  "id": "P1",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:05Z",
+  "http": 200,
+  "input": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"Of the 981 complaints in 21 districts, 296 were found to be of communal violence. The truth of 38 allegations, including temple grabbing and attacks, was not found. The remaining 123 incidents were related to political disputes. The victims are Awami League office-bearers.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Of the 981 complaints in 21 districts, 296 were found to be of communal violence. The truth of 38 allegations, including temple grabbing and attacks, was not found. The remaining 123 incidents were related to political disputes. The victims are Awami League office-bearers."
+ },
+ {
+  "id": "P1",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:07Z",
+  "http": 200,
+  "input": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Out of 981 allegations of communal violence in 21 districts, 296 were investigated and 135 were found to be true. 38 charges, including Temple seizure, assault, have not been substantiated. The remaining 123 cases were in political disputes. The victims are Awami League leaders.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Out of 981 allegations of communal violence in 21 districts, 296 were investigated and 135 were found to be true. 38 charges, including Temple seizure, assault, have not been substantiated. The remaining 123 cases were in political disputes. The victims are Awami League leaders.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Out of 981 allegations of communal violence in 21 districts, 296 were investigated and 135 were found to be true. 38 charges, including Temple seizure, assault, have not been substantiated. The remaining 123 cases were in political disputes. The victims are Awami League leaders."
+ },
+ {
+  "id": "P1-sel-a",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:09Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের পরিসংখ্যান অনুযায়ী, পঞ্চগড়ে ৮৭টি সাম্প্রদায়িক সহিংসতার ঘটনা ঘটেছে। সমকাল ১০টি ঘটনার অনুসন্ধান করেছে।",
+  "raw": "[\"According to Oikya Parishad statistics, there have been 87 incidents of communal violence in Panchagarh. Samakal investigated 10 incidents.\"]",
+  "output": "According to Oikya Parishad statistics, there have been 87 incidents of communal violence in Panchagarh. Samakal investigated 10 incidents."
+ },
+ {
+  "id": "P1-sel-a",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:53:10Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের পরিসংখ্যান অনুযায়ী, পঞ্চগড়ে ৮৭টি সাম্প্রদায়িক সহিংসতার ঘটনা ঘটেছে। সমকাল ১০টি ঘটনার অনুসন্ধান করেছে।",
+  "raw": "{\"responseData\":{\"translatedText\":\"According to the statistics of the Unity Council, 87 incidents of communal violence occurred in Panchagarh. Samakal investigated 10 of these incidents.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0990\\u0995\\u09cd\\u09af \\u09aa\\u09b0\\u09bf\\u09b7\\u09a6\\u09c7\\u09b0 \\u09aa\\u09b0\\u09bf\\u09b8\\u0982\\u0996\\u09cd\\u09af\\u09be\\u09a8 \\u0985\\u09a8\\u09c1\\u09af\\u09be\\u09af\\u09bc\\u09c0, \\u09aa\\u099e\\u09cd\\u099a\\u0997\\u09a1\\u09bc\\u09c7 \\u09ee\\u09ed\\u099f\\u09bf \\u09b8\\u09be\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09bf\\u0995 \\u09b8\\u09b9\\u09bf\\u0982\\u09b8\\u09a4\\u09be\\u09b0 \\u0998\\u099f\\u09a8\\u09be \\u0998\\u099f\\u09c7\\u099b\\u09c7\\u0964 \\u09b8\\u09ae\\u0995\\u09be\\u09b2 \\u09e7\\u09e6\\u099f\\u09bf \\u0998\\u099f\\u09a8\\u09be\\u09b0 \\u0985\\u09a8\\u09c1\\u09b8\\u09a8\\u09cd\\u09a7\\u09be\\u09a8 \\u0995\\u09b0\\u09c7\\u099b\\u09c7\\u0964\",\"translation\":\"According to the statistics of the Unity Council, 87 incidents of communal violence occurred in Panchagarh. Samakal investigated 10 of these incidents.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:53:11\",\"last-update-date\":\"2026-12-22 12:53:11\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "According to the statistics of the Unity Council, 87 incidents of communal violence occurred in Panchagarh. Samakal investigated 10 of these incidents."
+ },
+ {
+  "id": "P1-sel-a",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:12Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের পরিসংখ্যান অনুযায়ী, পঞ্চগড়ে ৮৭টি সাম্প্রদায়িক সহিংসতার ঘটনা ঘটেছে। সমকাল ১০টি ঘটনার অনুসন্ধান করেছে।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"According to the statistics of the Oikya Parishad, there were 87 incidents of communal violence in Panchagarh. Samakal investigated 10 incidents.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "According to the statistics of the Oikya Parishad, there were 87 incidents of communal violence in Panchagarh. Samakal investigated 10 incidents."
+ },
+ {
+  "id": "P1-sel-a",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:14Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের পরিসংখ্যান অনুযায়ী, পঞ্চগড়ে ৮৭টি সাম্প্রদায়িক সহিংসতার ঘটনা ঘটেছে। সমকাল ১০টি ঘটনার অনুসন্ধান করেছে।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"According to Ekta Parishad statistics, there were 87 incidents of communal violence in Panchagarh. Samakal investigated 10 cases.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"According to Ekta Parishad statistics, there were 87 incidents of communal violence in Panchagarh. Samakal investigated 10 cases.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "According to Ekta Parishad statistics, there were 87 incidents of communal violence in Panchagarh. Samakal investigated 10 cases."
+ },
+ {
+  "id": "P1-sel-b",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:17Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের তালিকা অনুযায়ী লালমনিরহাটে ৪৪টি হামলা হয়েছে। সমকাল ১০টি ঘটনা অনুসন্ধান করেছে।",
+  "raw": "[\"According to the list of Oikya Parishad, there have been 44 attacks in Lalmonirhat. Samakal investigated 10 incidents.\"]",
+  "output": "According to the list of Oikya Parishad, there have been 44 attacks in Lalmonirhat. Samakal investigated 10 incidents."
+ },
+ {
+  "id": "P1-sel-b",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:53:19Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের তালিকা অনুযায়ী লালমনিরহাটে ৪৪টি হামলা হয়েছে। সমকাল ১০টি ঘটনা অনুসন্ধান করেছে।",
+  "raw": "{\"responseData\":{\"translatedText\":\"According to the list of the Unity Council, 44 attacks took place in Lalmonirhat. Samakal investigated 10 of these incidents.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0990\\u0995\\u09cd\\u09af \\u09aa\\u09b0\\u09bf\\u09b7\\u09a6\\u09c7\\u09b0 \\u09a4\\u09be\\u09b2\\u09bf\\u0995\\u09be \\u0985\\u09a8\\u09c1\\u09af\\u09be\\u09af\\u09bc\\u09c0 \\u09b2\\u09be\\u09b2\\u09ae\\u09a8\\u09bf\\u09b0\\u09b9\\u09be\\u099f\\u09c7 \\u09ea\\u09ea\\u099f\\u09bf \\u09b9\\u09be\\u09ae\\u09b2\\u09be \\u09b9\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964 \\u09b8\\u09ae\\u0995\\u09be\\u09b2 \\u09e7\\u09e6\\u099f\\u09bf \\u0998\\u099f\\u09a8\\u09be \\u0985\\u09a8\\u09c1\\u09b8\\u09a8\\u09cd\\u09a7\\u09be\\u09a8 \\u0995\\u09b0\\u09c7\\u099b\\u09c7\\u0964\",\"translation\":\"According to the list of the Unity Council, 44 attacks took place in Lalmonirhat. Samakal investigated 10 of these incidents.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:53:20\",\"last-update-date\":\"2026-12-22 12:53:20\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "According to the list of the Unity Council, 44 attacks took place in Lalmonirhat. Samakal investigated 10 of these incidents."
+ },
+ {
+  "id": "P1-sel-b",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:21Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের তালিকা অনুযায়ী লালমনিরহাটে ৪৪টি হামলা হয়েছে। সমকাল ১০টি ঘটনা অনুসন্ধান করেছে।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"According to the list of the Oikya Parishad, there were 44 attacks in Lalmonirhat. The Samakal investigated 10 incidents.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "According to the list of the Oikya Parishad, there were 44 attacks in Lalmonirhat. The Samakal investigated 10 incidents."
+ },
+ {
+  "id": "P1-sel-b",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:23Z",
+  "http": 200,
+  "input": "ঐক্য পরিষদের তালিকা অনুযায়ী লালমনিরহাটে ৪৪টি হামলা হয়েছে। সমকাল ১০টি ঘটনা অনুসন্ধান করেছে।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"According to the Ekta Parishad list, there were 44 attacks in Lalmonirhat. Samakal explored 10 phenomena.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"According to the Ekta Parishad list, there were 44 attacks in Lalmonirhat. Samakal explored 10 phenomena.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "According to the Ekta Parishad list, there were 44 attacks in Lalmonirhat. Samakal explored 10 phenomena."
+ },
+ {
+  "id": "P1-sel-c",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:25Z",
+  "http": 200,
+  "input": "বগুড়ায় ৪২টি ঘটনা রয়েছে তালিকায়। সমকাল সব অনুসন্ধান করে ২৯ ঘটনার সত্যতা পেয়েছে।",
+  "raw": "[\"Bogra has 42 incidents in the list. Samakal found 29 facts after investigating all.\"]",
+  "output": "Bogra has 42 incidents in the list. Samakal found 29 facts after investigating all."
+ },
+ {
+  "id": "P1-sel-c",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:53:26Z",
+  "http": 200,
+  "input": "বগুড়ায় ৪২টি ঘটনা রয়েছে তালিকায়। সমকাল সব অনুসন্ধান করে ২৯ ঘটনার সত্যতা পেয়েছে।",
+  "raw": "{\"responseData\":{\"translatedText\":\"The list includes 42 incidents in Bogura. After thorough investigation, Samakal confirmed the authenticity of 29 incidents.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09ac\\u0997\\u09c1\\u09a1\\u09bc\\u09be\\u09af\\u09bc \\u09ea\\u09e8\\u099f\\u09bf \\u0998\\u099f\\u09a8\\u09be \\u09b0\\u09af\\u09bc\\u09c7\\u099b\\u09c7 \\u09a4\\u09be\\u09b2\\u09bf\\u0995\\u09be\\u09af\\u09bc\\u0964 \\u09b8\\u09ae\\u0995\\u09be\\u09b2 \\u09b8\\u09ac \\u0985\\u09a8\\u09c1\\u09b8\\u09a8\\u09cd\\u09a7\\u09be\\u09a8 \\u0995\\u09b0\\u09c7 \\u09e8\\u09ef \\u0998\\u099f\\u09a8\\u09be\\u09b0 \\u09b8\\u09a4\\u09cd\\u09af\\u09a4\\u09be \\u09aa\\u09c7\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u0964\",\"translation\":\"The list includes 42 incidents in Bogura. After thorough investigation, Samakal confirmed the authenticity of 29 incidents.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:53:27\",\"last-update-date\":\"2026-12-22 12:53:27\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "The list includes 42 incidents in Bogura. After thorough investigation, Samakal confirmed the authenticity of 29 incidents."
+ },
+ {
+  "id": "P1-sel-c",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:29Z",
+  "http": 200,
+  "input": "বগুড়ায় ৪২টি ঘটনা রয়েছে তালিকায়। সমকাল সব অনুসন্ধান করে ২৯ ঘটনার সত্যতা পেয়েছে।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"There are 42 incidents in Bogra in the list. The Samakal has found the truth of 29 incidents after investigating everything.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "There are 42 incidents in Bogra in the list. The Samakal has found the truth of 29 incidents after investigating everything."
+ },
+ {
+  "id": "P1-sel-c",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:30Z",
+  "http": 200,
+  "input": "বগুড়ায় ৪২টি ঘটনা রয়েছে তালিকায়। সমকাল সব অনুসন্ধান করে ২৯ ঘটনার সত্যতা পেয়েছে।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"There are 42 cases in the list. A total of 29 cases have been confirmed.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"There are 42 cases in the list. A total of 29 cases have been confirmed.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "There are 42 cases in the list. A total of 29 cases have been confirmed."
+ },
+ {
+  "id": "P1-sel-d",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:32Z",
+  "http": 200,
+  "input": "চট্টগ্রামের ১৩ ঘটনার সবক’টির অনুসন্ধান করে দুটির সত্যতা পেয়েছে সমকাল।",
+  "raw": "[\"Samakal found two of the 13 incidents in Chittagong to be true.\"]",
+  "output": "Samakal found two of the 13 incidents in Chittagong to be true."
+ },
+ {
+  "id": "P1-sel-d",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:53:34Z",
+  "http": 200,
+  "input": "চট্টগ্রামের ১৩ ঘটনার সবক’টির অনুসন্ধান করে দুটির সত্যতা পেয়েছে সমকাল।",
+  "raw": "{\"responseData\":{\"translatedText\":\"Samakal investigated all 13 incidents in Chittagong and found two of them to be true.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae\\u09c7\\u09b0 \\u09e7\\u09e9 \\u0998\\u099f\\u09a8\\u09be\\u09b0 \\u09b8\\u09ac\\u0995\\u2019\\u099f\\u09bf\\u09b0 \\u0985\\u09a8\\u09c1\\u09b8\\u09a8\\u09cd\\u09a7\\u09be\\u09a8 \\u0995\\u09b0\\u09c7 \\u09a6\\u09c1\\u099f\\u09bf\\u09b0 \\u09b8\\u09a4\\u09cd\\u09af\\u09a4\\u09be \\u09aa\\u09c7\\u09af\\u09bc\\u09c7\\u099b\\u09c7 \\u09b8\\u09ae\\u0995\\u09be\\u09b2\\u0964\",\"translation\":\"Samakal investigated all 13 incidents in Chittagong and found two of them to be true.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:53:35\",\"last-update-date\":\"2026-12-22 12:53:35\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "Samakal investigated all 13 incidents in Chittagong and found two of them to be true."
+ },
+ {
+  "id": "P1-sel-d",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:36Z",
+  "http": 200,
+  "input": "চট্টগ্রামের ১৩ ঘটনার সবক’টির অনুসন্ধান করে দুটির সত্যতা পেয়েছে সমকাল।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"Samakal has investigated all the 13 incidents in Chittagong and found the truth of two of them.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Samakal has investigated all the 13 incidents in Chittagong and found the truth of two of them."
+ },
+ {
+  "id": "P1-sel-d",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:38Z",
+  "http": 200,
+  "input": "চট্টগ্রামের ১৩ ঘটনার সবক’টির অনুসন্ধান করে দুটির সত্যতা পেয়েছে সমকাল।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"All 13 cases of Chittagong ' টির ' have been investigated and two have been found to be true.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"All 13 cases of Chittagong ' tir ' have been investigated and two have been found to be true.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "All 13 cases of Chittagong ' টির ' have been investigated and two have been found to be true."
+ },
+ {
+  "id": "P2-ctx",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:40Z",
+  "http": 200,
+  "input": "সাম্প্রদায়িক সহিংসতার ব্যাখ্যা কী, তা ঐক্য পরিষদের তথ্য সংগ্রহ ও মনিটরিং সেলের সদস্য সচিব [নাম]-এর কাছে জানতে চেয়েছিল সমকাল।",
+  "raw": "[\"Samakal sought to know the explanation of the communal violence from the Member Secretary [Name] of the Information Collection and Monitoring Cell of Oikya Parishad.\"]",
+  "output": "Samakal sought to know the explanation of the communal violence from the Member Secretary [Name] of the Information Collection and Monitoring Cell of Oikya Parishad."
+ },
+ {
+  "id": "P2-ctx",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:53:41Z",
+  "http": 200,
+  "input": "সাম্প্রদায়িক সহিংসতার ব্যাখ্যা কী, তা ঐক্য পরিষদের তথ্য সংগ্রহ ও মনিটরিং সেলের সদস্য সচিব [নাম]-এর কাছে জানতে চেয়েছিল সমকাল।",
+  "raw": "{\"responseData\":{\"translatedText\":\"Samakal sought to know from [Name], Member Secretary of the Information Collection and Monitoring Cell of the Unity Council, what the explanation for the communal violence was.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09b8\\u09be\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09bf\\u0995 \\u09b8\\u09b9\\u09bf\\u0982\\u09b8\\u09a4\\u09be\\u09b0 \\u09ac\\u09cd\\u09af\\u09be\\u0996\\u09cd\\u09af\\u09be \\u0995\\u09c0, \\u09a4\\u09be \\u0990\\u0995\\u09cd\\u09af \\u09aa\\u09b0\\u09bf\\u09b7\\u09a6\\u09c7\\u09b0 \\u09a4\\u09a5\\u09cd\\u09af \\u09b8\\u0982\\u0997\\u09cd\\u09b0\\u09b9 \\u0993 \\u09ae\\u09a8\\u09bf\\u099f\\u09b0\\u09bf\\u0982 \\u09b8\\u09c7\\u09b2\\u09c7\\u09b0 \\u09b8\\u09a6\\u09b8\\u09cd\\u09af \\u09b8\\u099a\\u09bf\\u09ac [\\u09a8\\u09be\\u09ae]-\\u098f\\u09b0 \\u0995\\u09be\\u099b\\u09c7 \\u099c\\u09be\\u09a8\\u09a4\\u09c7 \\u099a\\u09c7\\u09af\\u09bc\\u09c7\\u099b\\u09bf\\u09b2 \\u09b8\\u09ae\\u0995\\u09be\\u09b2\\u0964\",\"translation\":\"Samakal sought to know from [Name], Member Secretary of the Information Collection and Monitoring Cell of the Unity Council, what the explanation for the communal violence was.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:53:42\",\"last-update-date\":\"2026-12-22 12:53:42\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "Samakal sought to know from [Name], Member Secretary of the Information Collection and Monitoring Cell of the Unity Council, what the explanation for the communal violence was."
+ },
+ {
+  "id": "P2-ctx",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:44Z",
+  "http": 200,
+  "input": "সাম্প্রদায়িক সহিংসতার ব্যাখ্যা কী, তা ঐক্য পরিষদের তথ্য সংগ্রহ ও মনিটরিং সেলের সদস্য সচিব [নাম]-এর কাছে জানতে চেয়েছিল সমকাল।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"The Samakal wanted to know from the member secretary of the Oikya Parishad's data collection and monitoring cell [name] about the explanation of the communal violence.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "The Samakal wanted to know from the member secretary of the Oikya Parishad's data collection and monitoring cell [name] about the explanation of the communal violence."
+ },
+ {
+  "id": "P2-ctx",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:46Z",
+  "http": 200,
+  "input": "সাম্প্রদায়িক সহিংসতার ব্যাখ্যা কী, তা ঐক্য পরিষদের তথ্য সংগ্রহ ও মনিটরিং সেলের সদস্য সচিব [নাম]-এর কাছে জানতে চেয়েছিল সমকাল।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Samakal asked the Member Secretary of Ekta Parishad's information collection and monitoring cell [name] to explain the communal violence.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Samakal asked the Member Secretary of Ekta Parishad's information collection and monitoring cell [name] to explain the communal violence.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Samakal asked the Member Secretary of Ekta Parishad's information collection and monitoring cell [name] to explain the communal violence."
+ },
+ {
+  "id": "P2",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:48Z",
+  "http": 200,
+  "input": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে [নাম] বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+  "raw": "[\"Why is the name of Awami League Muslim leaders and activists not in the list? [Name] said, 'Let the government investigate,' to these questions, is the attack on Hindu activists an act of minority persecution? Even a communal violence is not acceptable.\"]",
+  "output": "Why is the name of Awami League Muslim leaders and activists not in the list? [Name] said, 'Let the government investigate,' to these questions, is the attack on Hindu activists an act of minority persecution? Even a communal violence is not acceptable."
+ },
+ {
+  "id": "P2",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:53:53Z",
+  "http": 200,
+  "input": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে [নাম] বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+  "raw": "{\"responseData\":{\"translatedText\":\"Why are the names of the Muslim leaders and activists of the Awami League who were attacked not included in the list? When asked whether the attacks on Hindu leaders constitute persecution of minorities, [name] said, \\\"Let the government investigate.\\\" Even a single instance of communal violence is unacceptable.\\\"\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0986\\u0993\\u09af\\u09bc\\u09be\\u09ae\\u09c0 \\u09b2\\u09c0\\u0997\\u09c7\\u09b0 \\u0986\\u0995\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09a4 \\u09ae\\u09c1\\u09b8\\u09b2\\u09ae\\u09be\\u09a8 \\u09a8\\u09c7\\u09a4\\u09be\\u0995\\u09b0\\u09cd\\u09ae\\u09c0\\u09b0 \\u09a8\\u09be\\u09ae \\u09a4\\u09be\\u09b2\\u09bf\\u0995\\u09be\\u09af\\u09bc \\u09a8\\u09c7\\u0987 \\u0995\\u09c7\\u09a8? \\u09b9\\u09bf\\u09a8\\u09cd\\u09a6\\u09c1 \\u09a8\\u09c7\\u09a4\\u09be\\u0995\\u09b0\\u09cd\\u09ae\\u09c0 \\u0986\\u0995\\u09cd\\u09b0\\u09be\\u09a8\\u09cd\\u09a4 \\u09b9\\u0993\\u09af\\u09bc\\u09be\\u0987 \\u0995\\u09c0 \\u09b8\\u0982\\u0996\\u09cd\\u09af\\u09be\\u09b2\\u0998\\u09c1 \\u09a8\\u09bf\\u09b0\\u09cd\\u09af\\u09be\\u09a4\\u09a8\\u2013 \\u098f\\u09b8\\u09ac \\u09aa\\u09cd\\u09b0\\u09b6\\u09cd\\u09a8\\u09c7 [\\u09a8\\u09be\\u09ae] \\u09ac\\u09b2\\u09c7\\u09a8, \\u2018\\u09b8\\u09b0\\u0995\\u09be\\u09b0 \\u09a4\\u09a6\\u09a8\\u09cd\\u09a4 \\u0995\\u09b0\\u09c1\\u0995\\u0964 \\u098f\\u0995\\u099f\\u09bf \\u09b8\\u09be\\u09ae\\u09cd\\u09aa\\u09cd\\u09b0\\u09a6\\u09be\\u09af\\u09bc\\u09bf\\u0995 \\u09b8\\u09b9\\u09bf\\u0982\\u09b8\\u09a4\\u09be\\u0993 \\u09a4\\u09cb \\u0997\\u09cd\\u09b0\\u09b9\\u09a3\\u09af\\u09cb\\u0997\\u09cd\\u09af \\u09a8\\u09af\\u09bc\\u0964\\u2019\",\"translation\":\"Why are the names of the Muslim leaders and activists of the Awami League who were attacked not included in the list? When asked whether the attacks on Hindu leaders constitute persecution of minorities, [name] said, \\\"Let the government investigate.\\\" Even a single instance of communal violence is unacceptable.\\\"\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:53:54\",\"last-update-date\":\"2026-12-22 12:53:54\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "Why are the names of the Muslim leaders and activists of the Awami League who were attacked not included in the list? When asked whether the attacks on Hindu leaders constitute persecution of minorities, [name] said, \"Let the government investigate.\" Even a single instance of communal violence is unacceptable.\""
+ },
+ {
+  "id": "P2",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:55Z",
+  "http": 200,
+  "input": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে [নাম] বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"Why is the name of the Muslim leader and activist of the Awami League not on the list? Asked if the attack on Hindu leaders and activists is a minority persecution, [name] said, \\\"Let the government investigate. Even a single communal violence is not acceptable. '\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Why is the name of the Muslim leader and activist of the Awami League not on the list? Asked if the attack on Hindu leaders and activists is a minority persecution, [name] said, \"Let the government investigate. Even a single communal violence is not acceptable. '"
+ },
+ {
+  "id": "P2",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:53:57Z",
+  "http": 200,
+  "input": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে [নাম] বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Why is the name of the Muslim leader of the Awami League not on the list? The Hindu leader asked the government to investigate the matter. Communal violence is unacceptable.’\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Why is the name of the Muslim leader of the Awami League not on the list? The Hindu leader asked the government to investigate the matter. Communal violence is unacceptable.’\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Why is the name of the Muslim leader of the Awami League not on the list? The Hindu leader asked the government to investigate the matter. Communal violence is unacceptable.’"
+ },
+ {
+  "id": "Q1",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:53:59Z",
+  "http": 200,
+  "input": "সরকার তদন্ত করুক",
+  "raw": "[\"Let the government investigate\"]",
+  "output": "Let the government investigate"
+ },
+ {
+  "id": "Q1",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:54:01Z",
+  "http": 200,
+  "input": "সরকার তদন্ত করুক",
+  "raw": "{\"responseData\":{\"translatedText\":\"The government should investigate\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u09b8\\u09b0\\u0995\\u09be\\u09b0 \\u09a4\\u09a6\\u09a8\\u09cd\\u09a4 \\u0995\\u09b0\\u09c1\\u0995\",\"translation\":\"The government should investigate\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:54:01\",\"last-update-date\":\"2026-12-22 12:54:01\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "The government should investigate"
+ },
+ {
+  "id": "Q1",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:03Z",
+  "http": 200,
+  "input": "সরকার তদন্ত করুক",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"Let the government investigate\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Let the government investigate"
+ },
+ {
+  "id": "Q1",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:04Z",
+  "http": 200,
+  "input": "সরকার তদন্ত করুক",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"The government should investigate\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"The government should investigate\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "The government should investigate"
+ },
+ {
+  "id": "Q2",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:54:06Z",
+  "http": 200,
+  "input": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+  "raw": "[\"If someone tries to overthrow us and live in peace, then this land will become Afghanistan, Syria.\"]",
+  "output": "If someone tries to overthrow us and live in peace, then this land will become Afghanistan, Syria."
+ },
+ {
+  "id": "Q2",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:54:08Z",
+  "http": 200,
+  "input": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+  "raw": "{\"responseData\":{\"translatedText\":\"If anyone tries to overthrow us and live in peace, this land will become Afghanistan, it will become Syria.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0995\\u09c7\\u0989 \\u09af\\u09a6\\u09bf \\u0986\\u09ae\\u09be\\u09a6\\u09c7\\u09b0 \\u0989\\u09ce\\u0996\\u09be\\u09a4 \\u0995\\u09b0\\u09c7 \\u09b6\\u09be\\u09a8\\u09cd\\u09a4\\u09bf\\u09a4\\u09c7 \\u09a5\\u09be\\u0995\\u09be\\u09b0 \\u099a\\u09c7\\u09b7\\u09cd\\u099f\\u09be \\u0995\\u09b0\\u09c7\\u09a8, \\u09a4\\u09be\\u09b9\\u09b2\\u09c7 \\u098f \\u09ad\\u09c2\\u09ae\\u09bf \\u0986\\u09ab\\u0997\\u09be\\u09a8\\u09bf\\u09b8\\u09cd\\u09a4\\u09be\\u09a8 \\u09b9\\u09ac\\u09c7, \\u09b8\\u09bf\\u09b0\\u09bf\\u09af\\u09bc\\u09be \\u09b9\\u09ac\\u09c7\\u0964\",\"translation\":\"If anyone tries to overthrow us and live in peace, this land will become Afghanistan, it will become Syria.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:54:09\",\"last-update-date\":\"2026-12-22 12:54:09\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "If anyone tries to overthrow us and live in peace, this land will become Afghanistan, it will become Syria."
+ },
+ {
+  "id": "Q2",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:10Z",
+  "http": 200,
+  "input": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"If anyone tries to overthrow us and live in peace, this land will be Afghanistan, it will be Syria.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "If anyone tries to overthrow us and live in peace, this land will be Afghanistan, it will be Syria."
+ },
+ {
+  "id": "Q2",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:12Z",
+  "http": 200,
+  "input": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"If anyone tries to overthrow us and live in peace, this land will be Afghanistan, Syria.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"If anyone tries to overthrow us and live in peace, this land will be Afghanistan, Syria.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "If anyone tries to overthrow us and live in peace, this land will be Afghanistan, Syria."
+ },
+ {
+  "id": "Q3",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:54:14Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে",
+  "raw": "[\"As the instigator of the incident\"]",
+  "output": "As the instigator of the incident"
+ },
+ {
+  "id": "Q3",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:54:15Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে",
+  "raw": "{\"responseData\":{\"translatedText\":\"As the instigator of the incident\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0998\\u099f\\u09a8\\u09be\\u09b0 \\u0989\\u09b8\\u0995\\u09be\\u09a8\\u09bf\\u09a6\\u09be\\u09a4\\u09be \\u09b9\\u09bf\\u09b8\\u09c7\\u09ac\\u09c7\",\"translation\":\"As the instigator of the incident\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:54:16\",\"last-update-date\":\"2026-12-22 12:54:16\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "As the instigator of the incident"
+ },
+ {
+  "id": "Q3",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:18Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"As the instigator of the incident\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "As the instigator of the incident"
+ },
+ {
+  "id": "Q3",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:19Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"As the instigator of the incident\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"As the instigator of the incident\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "As the instigator of the incident"
+ },
+ {
+  "id": "Q3-sent",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:54:21Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে চিন্ময়কে এই মামলার আসামি করা হয়।",
+  "raw": "[\"Chinmoy was accused in this case as the instigator of the incident.\"]",
+  "output": "Chinmoy was accused in this case as the instigator of the incident."
+ },
+ {
+  "id": "Q3-sent",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:54:24Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে চিন্ময়কে এই মামলার আসামি করা হয়।",
+  "raw": "{\"responseData\":{\"translatedText\":\"Chinmoy was named as an accused in this case as the instigator of the incident.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0998\\u099f\\u09a8\\u09be\\u09b0 \\u0989\\u09b8\\u0995\\u09be\\u09a8\\u09bf\\u09a6\\u09be\\u09a4\\u09be \\u09b9\\u09bf\\u09b8\\u09c7\\u09ac\\u09c7 \\u099a\\u09bf\\u09a8\\u09cd\\u09ae\\u09af\\u09bc\\u0995\\u09c7 \\u098f\\u0987 \\u09ae\\u09be\\u09ae\\u09b2\\u09be\\u09b0 \\u0986\\u09b8\\u09be\\u09ae\\u09bf \\u0995\\u09b0\\u09be \\u09b9\\u09af\\u09bc\\u0964\",\"translation\":\"Chinmoy was named as an accused in this case as the instigator of the incident.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:54:24\",\"last-update-date\":\"2026-12-22 12:54:24\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "Chinmoy was named as an accused in this case as the instigator of the incident."
+ },
+ {
+  "id": "Q3-sent",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:26Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে চিন্ময়কে এই মামলার আসামি করা হয়।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"Chinmoy was made an accused in the case as an instigator of the incident.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Chinmoy was made an accused in the case as an instigator of the incident."
+ },
+ {
+  "id": "Q3-sent",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:28Z",
+  "http": 200,
+  "input": "ঘটনার উসকানিদাতা হিসেবে চিন্ময়কে এই মামলার আসামি করা হয়।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"Chinmay was accused in the case as the instigator of the incident.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"Chinmay was accused in the case as the instigator of the incident.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "Chinmay was accused in the case as the instigator of the incident."
+ },
+ {
+  "id": "Q3-ctx",
+  "service": "google_clients5",
+  "endpoint": "https://clients5.google.com/translate_a/t",
+  "utc": "2026-12-22T12:54:30Z",
+  "http": 200,
+  "input": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন।",
+  "raw": "[\"According to court sources, [name 1], [name 2] and [name 3] among the accused in Saiful's murder have given a confessional statement in the court.\"]",
+  "output": "According to court sources, [name 1], [name 2] and [name 3] among the accused in Saiful's murder have given a confessional statement in the court."
+ },
+ {
+  "id": "Q3-ctx",
+  "service": "mymemory",
+  "endpoint": "https://api.mymemory.translated.net/get",
+  "utc": "2026-12-22T12:54:31Z",
+  "http": 200,
+  "input": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন।",
+  "raw": "{\"responseData\":{\"translatedText\":\"According to court sources, [Name 1], [Name 2] and [Name 3], among the accused in the murder of Saifullah, have given confessional statements in court.\",\"match\":0.85},\"quotaFinished\":false,\"mtLangSupported\":null,\"responseDetails\":\"\",\"responseStatus\":200,\"responderId\":null,\"exception_code\":null,\"matches\":[{\"id\":0,\"segment\":\"\\u0986\\u09a6\\u09be\\u09b2\\u09a4 \\u09b8\\u09c2\\u09a4\\u09cd\\u09b0 \\u099c\\u09be\\u09a8\\u09be\\u09af\\u09bc, \\u09b8\\u09be\\u0987\\u09ab\\u09c1\\u09b2 \\u09b9\\u09a4\\u09cd\\u09af\\u09be\\u09b0 \\u0986\\u09b8\\u09be\\u09ae\\u09bf\\u09a6\\u09c7\\u09b0 \\u09ae\\u09a7\\u09cd\\u09af\\u09c7 [\\u09a8\\u09be\\u09ae \\u09e7], [\\u09a8\\u09be\\u09ae \\u09e8] \\u0993 [\\u09a8\\u09be\\u09ae \\u09e9] \\u0986\\u09a6\\u09be\\u09b2\\u09a4\\u09c7 \\u09b8\\u09cd\\u09ac\\u09c0\\u0995\\u09be\\u09b0\\u09cb\\u0995\\u09cd\\u09a4\\u09bf\\u09ae\\u09c2\\u09b2\\u0995 \\u099c\\u09ac\\u09be\\u09a8\\u09ac\\u09a8\\u09cd\\u09a6\\u09bf \\u09a6\\u09bf\\u09af\\u09bc\\u09c7\\u099b\\u09c7\\u09a8\\u0964\",\"translation\":\"According to court sources, [Name 1], [Name 2] and [Name 3], among the accused in the murder of Saifullah, have given confessional statements in court.\",\"source\":\"bn-IN\",\"target\":\"en-GB\",\"quality\":70,\"reference\":\"Machine Translation.\",\"usage-count\":2,\"subject\":false,\"created-by\":\"MT!\",\"last-updated-by\":\"MT!\",\"create-date\":\"2026-12-22 12:54:32\",\"last-update-date\":\"2026-12-22 12:54:32\",\"match\":0.85,\"penalty\":null,\"model\":\"neural\"}]}",
+  "output": "According to court sources, [Name 1], [Name 2] and [Name 3], among the accused in the murder of Saifullah, have given confessional statements in court."
+ },
+ {
+  "id": "Q3-ctx",
+  "service": "duckduckgo_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:34Z",
+  "http": 200,
+  "input": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন।",
+  "raw": "{\"engine\":\"duckduckgo\",\"detected\":\"\",\"translated-text\":\"According to court sources, Saiful gave confessional statements to the court among the murder accused.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "According to court sources, Saiful gave confessional statements to the court among the murder accused."
+ },
+ {
+  "id": "Q3-ctx",
+  "service": "yandex_via_mozhi",
+  "endpoint": "https://mozhi.pussthecat.org/api/translate",
+  "utc": "2026-12-22T12:54:35Z",
+  "http": 200,
+  "input": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন।",
+  "raw": "{\"engine\":\"yandex\",\"detected\":\"\",\"translated-text\":\"According to the court sources, Saiful [name 1], [Name 2] and [name 3] of the accused in the murder have given confessional testimony in the court.\",\"source_language\":\"bn\",\"target_language\":\"en\",\"word_choices\":null,\"source_transliteration\":\"According to the court sources, Saiful [name 1], [Name 2] and [name 3] of the accused in the murder have given confessional testimony in the court.\",\"target_transliteration\":\"\",\"source_synonyms\":null,\"target_synonyms\":null,\"source_antonyms\":null,\"target_antonyms\":null,\"source_equivalent_target_lang\":null,\"target_equivalent_source_lang\":null}",
+  "output": "According to the court sources, Saiful [name 1], [Name 2] and [name 3] of the accused in the murder have given confessional testimony in the court."
+ }
+]

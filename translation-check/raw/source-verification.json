@@ -1,0 +1,450 @@
+{
+ "note": "Source copies re-fetched 22 Dec 2026 to confirm the Bengali strings. Live news pages carry rotating ads/timestamps, so live hashes differ from the record for bdnews24 and BBC; their text was matched instead.",
+ "pages": {
+  "bbc2024.live.html": {
+   "key": "bbc2024",
+   "url": "https://www.bbc.com/bengali/articles/ckglqk5zpyeo",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:06:09Z",
+   "bytes": 378540,
+   "sha256": "c426d3e432d16719e71326247bf3a6a33c0ed251ea93595ead5b56632764ce3a",
+   "record_sha256_prefix": "33876be2cdfb",
+   "hash_matches_record": false
+  },
+  "bbc2024.wb.html": {
+   "key": "bbc2024",
+   "url": "https://www.bbc.com/bengali/articles/ckglqk5zpyeo",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:06:20Z",
+   "bytes": 55734,
+   "sha256": "4fac73190eb633229e641597434b4324a8c434fba6f4e8bdf7dad1384e365eb7",
+   "record_sha256_prefix": "33876be2cdfb",
+   "hash_matches_record": false
+  },
+  "bdn2024a.live.html": {
+   "key": "bdn2024a",
+   "url": "https://bangla.bdnews24.com/ctg/fabcf4fdaea5",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:05:14Z",
+   "bytes": 159359,
+   "sha256": "7c4c4a0e1061cc595f8446e7f1fd226e021801ffefa3e3ea45beb6b4d06e0c66",
+   "record_sha256_prefix": "3f8ca3c6850e",
+   "hash_matches_record": false
+  },
+  "bdn2024a.wb.html": {
+   "key": "bdn2024a",
+   "url": "https://bangla.bdnews24.com/ctg/fabcf4fdaea5",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:05:21Z",
+   "bytes": 21686,
+   "sha256": "5a98f88a10adecb5745788579454ea0fbc9867b61a15681280b3d4aeb3aaf1af",
+   "record_sha256_prefix": "3f8ca3c6850e",
+   "hash_matches_record": false
+  },
+  "bdn2025a.live.html": {
+   "key": "bdn2025a",
+   "url": "https://bangla.bdnews24.com/bangladesh/0529143207d3",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:05:21Z",
+   "bytes": 158645,
+   "sha256": "dcdbc26bbb2a24a26658c3fc17c54491a47bf8f92f4303d1be34504c9f1def23",
+   "record_sha256_prefix": "6985132f956c",
+   "hash_matches_record": false
+  },
+  "bdn2025a.wb.html": {
+   "key": "bdn2025a",
+   "url": "https://bangla.bdnews24.com/bangladesh/0529143207d3",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:05:28Z",
+   "bytes": 21032,
+   "sha256": "c8d2d9ad562d410e97002f294320d897c09eaef23b5482b6963be571c9724bac",
+   "record_sha256_prefix": "6985132f956c",
+   "hash_matches_record": false
+  },
+  "bdn2025b.live.html": {
+   "key": "bdn2025b",
+   "url": "https://bangla.bdnews24.com/ctg/29fa976cf433",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:05:29Z",
+   "bytes": 179347,
+   "sha256": "e246c091e8ff5108f45738c7bba587ba152952120598a074003cc390af0ed653",
+   "record_sha256_prefix": "3bdc216aaaa2",
+   "hash_matches_record": false
+  },
+  "bdn2026b.live.html": {
+   "key": "bdn2026b",
+   "url": "https://bangla.bdnews24.com/ctg/isoctbn4bv",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:05:29Z",
+   "bytes": 156708,
+   "sha256": "336e2258253b470157eb2ce6898223f483edd6703a5ef9abc24bc266e50f9e12",
+   "record_sha256_prefix": "cddf9714c0c2",
+   "hash_matches_record": false
+  },
+  "bdn2026b.wb.html": {
+   "key": "bdn2026b",
+   "url": "https://bangla.bdnews24.com/ctg/isoctbn4bv",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:05:38Z",
+   "bytes": 21614,
+   "sha256": "74935c4737fc5b1e0e50d2241e51f976baa6e1010c1ae54614e1093f3ed97fa3",
+   "record_sha256_prefix": "cddf9714c0c2",
+   "hash_matches_record": false
+  },
+  "jug2024.live.html": {
+   "key": "jug2024",
+   "url": "https://www.jugantor.com/country-news/872526",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:05:38Z",
+   "bytes": 4994,
+   "sha256": "a0a2654bc1e7f378e1d964b77e5a5348e3ea76b454580a0329ffb35f1e616b9f",
+   "record_sha256_prefix": "08591d2e1ce0",
+   "hash_matches_record": false
+  },
+  "jug2024.wb.html": {
+   "key": "jug2024",
+   "url": "https://www.jugantor.com/country-news/872526",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:05:46Z",
+   "bytes": 15121,
+   "sha256": "08591d2e1ce0b8915684f166ce2a8378f0a676873b1af7fab07790a27769a47a",
+   "record_sha256_prefix": "08591d2e1ce0",
+   "hash_matches_record": true
+  },
+  "pa2024a.live.html": {
+   "key": "pa2024a",
+   "url": "https://www.prothomalo.com/bangladesh/district/jp9q1zmewi",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:05:46Z",
+   "bytes": 2923057,
+   "sha256": "22560f70216a220eb006c2cb7478743a66e1bdb6da550aa01037fd2997482857",
+   "record_sha256_prefix": "22560f70216a",
+   "hash_matches_record": true
+  },
+  "pa2024a.wb.html": {
+   "key": "pa2024a",
+   "url": "https://www.prothomalo.com/bangladesh/district/jp9q1zmewi",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:05:54Z",
+   "bytes": 345709,
+   "sha256": "413ebf225e7db9ba93a7925a434813a34237387b4f9859f77efcf67ee410ca2d",
+   "record_sha256_prefix": "22560f70216a",
+   "hash_matches_record": false
+  },
+  "pa2026a.live.html": {
+   "key": "pa2026a",
+   "url": "https://www.prothomalo.com/bangladesh/district/yo1e860cwt",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:05:55Z",
+   "bytes": 2912632,
+   "sha256": "49905cb1180755e76289eb67c2f4946658fe45c5c0ee8547e59aae6b94291761",
+   "record_sha256_prefix": "49905cb11807",
+   "hash_matches_record": true
+  },
+  "pa2026a.wb.html": {
+   "key": "pa2026a",
+   "url": "https://www.prothomalo.com/bangladesh/district/yo1e860cwt",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:06:02Z",
+   "bytes": 344759,
+   "sha256": "5913792e52273e7b23ceafbef8108d2cd13d43e77024929896cbd3baf2905b6b",
+   "record_sha256_prefix": "49905cb11807",
+   "hash_matches_record": false
+  },
+  "sam2024.live.html": {
+   "key": "sam2024",
+   "url": "https://samakal.com/bangladesh/article/269971/",
+   "variant": "live",
+   "fetched_utc": "2026-12-22T04:06:02Z",
+   "bytes": 4976,
+   "sha256": "737ee778c8d5e3eccc30cf4871149f64d0fc354637e635341c005550172110c1",
+   "record_sha256_prefix": "70e63dc43f66",
+   "hash_matches_record": false
+  },
+  "sam2024.wb.html": {
+   "key": "sam2024",
+   "url": "https://samakal.com/bangladesh/article/269971/",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:06:09Z",
+   "bytes": 5894,
+   "sha256": "4b721957a3e392ba63e9c09c99f44d31c045d0f68457597cd4cc91e4cb598897",
+   "record_sha256_prefix": "70e63dc43f66",
+   "hash_matches_record": false
+  },
+  "dl/sam2024.wb2.html": {
+   "key": "sam2024",
+   "url": "https://web.archive.org/web/20260924234314id_/https://samakal.com/bangladesh/article/269971",
+   "variant": "wayback id_ raw",
+   "fetched_utc": "2026-12-22T04:06:37Z",
+   "bytes": 20226,
+   "sha256": "70e63dc43f66ab61b122dcf39553383aedbb2f9b5c3d06544acbd2e6e6f7c7af",
+   "record_sha256_prefix": "70e63dc43f66",
+   "hash_matches_record": true
+  }
+ },
+ "items": [
+  {
+   "id": "Q1",
+   "kind": "in-text quote",
+   "loc": "§3 ¶ on Samakal (paper.md l.83; PDF p.7)",
+   "src": "S-156 Samakal 2024",
+   "bn": "সরকার তদন্ত করুক",
+   "en": "let the government investigate",
+   "source_page": "dl/sam2024.wb2.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "Q2",
+   "kind": "in-text quote",
+   "loc": "§4 rally ¶ (paper.md l.115; PDF p.9)",
+   "src": "S-183 Prothom Alo 2024a",
+   "bn": "কেউ যদি আমাদের উৎখাত করে শান্তিতে থাকার চেষ্টা করেন, তাহলে এ ভূমি আফগানিস্তান হবে, সিরিয়া হবে।",
+   "en": "If anyone tries to live in peace by uprooting us, this land will become Afghanistan, will become Syria",
+   "source_page": "dl/pa2024a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "Q3",
+   "kind": "in-text quote",
+   "loc": "§5 trial ¶ (paper.md l.139; PDF p.11)",
+   "src": "S-189 Prothom Alo 2026a",
+   "bn": "ঘটনার উসকানিদাতা হিসেবে",
+   "en": "as the instigator of the incident",
+   "source_page": "dl/pa2026a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H1",
+   "kind": "reference headline",
+   "loc": "References: bdnews24.com 2024a",
+   "src": "S-185",
+   "bn": "পতাকাকাণ্ড: সনাতন জাগরণ মঞ্চের মুখপাত্রসহ ১৯ জনের বিরুদ্ধে রাষ্ট্রদোহ মামলা",
+   "en": "Flag incident: sedition case against 19 including the Sanatan Jagaran Mancha spokesperson",
+   "source_page": "dl/bdn2024a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H2",
+   "kind": "reference headline",
+   "loc": "References: bdnews24.com 2025a",
+   "src": "S-198",
+   "bn": "রাষ্ট্রদ্রোহ মামলায় চিন্ময় দাসের জামিন স্থগিত",
+   "en": "Chinmoy Das’s bail stayed in sedition case",
+   "source_page": "dl/bdn2025a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H3",
+   "kind": "reference headline",
+   "loc": "References: bdnews24.com 2025b",
+   "src": "S-249",
+   "bn": "আইনজীবী আলিফ হত্যার অভিযোগপত্রে প্রধান আসামি চিন্ময়",
+   "en": "Chinmoy prime accused in charge sheet over lawyer Alif’s murder",
+   "source_page": "dl/bdn2025b.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H4",
+   "kind": "reference headline",
+   "loc": "References: bdnews24.com 2026b",
+   "src": "S-191",
+   "bn": "চিন্ময় কৃষ্ণকে চট্টগ্রাম কারাগার থেকে কেরাণীগঞ্জে স্থানান্তর",
+   "en": "Chinmoy Krishna moved from Chattogram jail to Keraniganj",
+   "source_page": "dl/bdn2026b.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H5",
+   "kind": "reference headline",
+   "loc": "References: Jugantor 2024",
+   "src": "CL-SRC-012",
+   "bn": "চট্টগ্রামে গেরুয়া পতাকাকাণ্ড: ১৯ জনের বিরুদ্ধে রাষ্ট্রদ্রোহ মামলা",
+   "en": "Saffron flag incident in Chattogram: sedition case against 19",
+   "source_page": "dl/jug2024.wb.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H6",
+   "kind": "reference headline",
+   "loc": "References: Prothom Alo 2024a",
+   "src": "S-183",
+   "bn": "চট্টগ্রামে ৮ দফা দাবিতে হিন্দু সম্প্রদায়ের গণসমাবেশ, ঢাকা অভিমুখে লংমার্চের ঘোষণা",
+   "en": "Hindu community rally in Chattogram on eight-point demand; long march to Dhaka announced",
+   "source_page": "dl/pa2024a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H7",
+   "kind": "reference headline",
+   "loc": "References: Prothom Alo 2026a",
+   "src": "S-189",
+   "bn": "চিন্ময়সহ ৩৯ জনের বিচার শুরুর আদেশ",
+   "en": "Trial of 39 including Chinmoy ordered to begin",
+   "source_page": "dl/pa2026a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H8",
+   "kind": "reference headline",
+   "loc": "References: Samakal 2024",
+   "src": "S-156",
+   "bn": "সাম্প্রদায়িক সহিংসতার সত্যতা ১৩৫টিতে",
+   "en": "Communal violence found true in 135 cases",
+   "source_page": "dl/sam2024.wb2.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "H9",
+   "kind": "reference headline",
+   "loc": "References: Tanvi 2024",
+   "src": "S-076",
+   "bn": "চট্টগ্রামে নিহত আইনজীবী সাইফুল ইসলাম আলিফের পরিচয় ও ঘটনা সম্পর্কে যা জানা যাচ্ছে",
+   "en": "What is known about the identity of lawyer Saiful Islam Alif, killed in Chattogram, and the incident",
+   "source_page": "dl/bbc2024.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P1",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§3 ¶ on Samakal (l.83)",
+   "src": "S-156",
+   "bn": "সমকাল ২১ জেলার ৯৮১ অভিযোগের ২৯৬টির তথ্যানুসন্ধান কর ১৩৫টিতে সাম্প্রদায়িক সহিংসতার সত্যতা পেয়েছে। মন্দির দখল, হামলাসহ ৩৮ অভিযোগের সত্যতা মেলেনি। বাকি ১২৩ ঘটনা রাজনৈতিক বিরোধে হয়েছে। আক্রান্তরা আওয়ামী লীগের পদধারী নেতা।",
+   "en": "Samakal investigated 296 of 981 listed allegations in 21 districts, chosen by the paper rather than at random, and found communal violence in 135, political disputes whose victims were Awami League office-holders in 123, and 38 not true",
+   "source_page": "dl/sam2024.wb2.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P2",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§3 ¶ on Samakal (l.83)",
+   "src": "S-156",
+   "bn": "আওয়ামী লীগের আক্রান্ত মুসলমান নেতাকর্মীর নাম তালিকায় নেই কেন? হিন্দু নেতাকর্মী আক্রান্ত হওয়াই কী সংখ্যালঘু নির্যাতন– এসব প্রশ্নে মনীন্দ্র কুমার বলেন, ‘সরকার তদন্ত করুক। একটি সাম্প্রদায়িক সহিংসতাও তো গ্রহণযোগ্য নয়।’",
+   "en": "Samakal also asked why Muslim Awami League activists attacked in the same incidents were absent from the list; the council's officer replied 'let the government investigate'",
+   "source_page": "dl/sam2024.wb2.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P2b",
+   "kind": "context for P2",
+   "loc": "§3 ¶ on Samakal (l.83)",
+   "src": "S-156",
+   "bn": "যদিও ক্ষমতাচ্যুত দলের আক্রান্ত মুসলমান নেতাকর্মীর নাম নেই তালিকায়।",
+   "en": "(context for 'attacked in the same incidents')",
+   "source_page": "dl/sam2024.wb2.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P3",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§4 rally ¶ (l.115)",
+   "src": "S-183",
+   "bn": "এলাকায় এলাকায় একেকটা যুব গোষ্ঠী গড়ে তুলুন। আমাদের দেবালয় আমরা পাহারা দেব।",
+   "en": "He also urged followers to form youth groups to guard temples",
+   "source_page": "dl/pa2024a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P4",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§4 rally ¶ (l.115)",
+   "src": "S-183",
+   "bn": "এটা সুশৃঙ্খল আন্দোলন, রাজনৈতিক আন্দোলন নয়।",
+   "en": "called theirs a disciplined, not a political, movement",
+   "source_page": "dl/pa2024a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P5",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§4 sedition ¶",
+   "src": "S-185 bdnews24 2024a (Jugantor 2024 identical sections)",
+   "bn": "[নাম] নামের এক ব্যক্তি বুধবার গভীর রাতে নগরীর কোতোয়ালি থানায় দণ্ডিবিধির ১২০(খ)/ ১২৪(ক)/ ১৫৩(ক)/ ১০৯/৩৪ ধারায় মামলাটি দায়ের করেন।",
+   "en": "Two Bengali-language outlets give the sections as 120B (criminal conspiracy), 124A (sedition), 153A (promoting enmity between groups), 109 (abetment) and 34 (common intention) of the Penal Code",
+   "redacted": "complainant's name replaced by [নাম] before sending (paper names him by role)",
+   "source_page": "dl/bdn2024a.live.html",
+   "verified": "segments-around-redaction:True"
+  },
+  {
+   "id": "P6",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§5 murder ¶",
+   "src": "S-191 bdnews24 2026b",
+   "bn": "ওই ঘটনায় আইনজীবী আলিফের বাবার করা মামলায় চিন্ময় কৃষ্ণ ব্রহ্মচারীর নাম না থাকলেও পুলিশ তদন্ত প্রতিবেদনে তাকে প্রধান আসামি করে।",
+   "en": "According to bdnews24, Das was not named in the father's FIR; police later made him the prime accused",
+   "source_page": "dl/bdn2026b.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P7",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§5 custody ¶",
+   "src": "S-191 bdnews24 2026b",
+   "bn": "বিডিনিউজ টোয়েন্টিফোর ডটকমকে তিনি বলেন, ‘রুটিন’ প্রক্রিয়ার অংশ হিসেবে তাকে কেরাণীগঞ্জে স্থানান্তর করা হয়েছে। “এটি সাধারণ প্রক্রিয়া। যেকোনো হাজতি বা কয়েদীকে যেকোন কারাগারে স্থানান্তর করা যায়।”",
+   "en": "the jail authorities described the transfer as routine",
+   "source_page": "dl/bdn2026b.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P8",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§5 trial ¶ (l.139)",
+   "src": "S-249 bdnews24 2025b",
+   "bn": "মোট ৩৮ জনকে আসামি করে মামলার অভিযোগপত্র আদালতে জমা দেওয়া হয়েছে। মামলার প্রধান আসামি চিন্ময় দাস ব্রহ্মচারী।",
+   "en": "On 1 July 2025 police charged 38 people, Das as prime accused",
+   "source_page": "dl/bdn2025b.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P9",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§5 trial ¶ (l.139)",
+   "src": "S-189 Prothom Alo 2026a",
+   "bn": "আদালত সূত্র জানায়, সাইফুল হত্যার আসামিদের মধ্যে [নাম ১], [নাম ২] ও [নাম ৩] আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন। এতে উল্লেখ করা হয়, আইনজীবীর ঘাড়ে বঁটি দিয়ে দুটি কোপ দেন [নাম ২]; আর কিরিচ দিয়ে কোপান [নাম ১]।",
+   "en": "Prothom Alo reports, citing court sources, that three co-accused made confessional statements describing the attack",
+   "redacted": "co-accused names replaced by [নাম ১–৩] before sending",
+   "source_page": "dl/pa2026a.live.html",
+   "verified": "segments-around-redaction:True"
+  },
+  {
+   "id": "P10",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§5 trial ¶ (l.139)",
+   "src": "S-189 Prothom Alo 2026a",
+   "bn": "পরে বাদী নারাজি দিলে একই বছরের ২৫ আগস্ট আদালত আসামি [নাম]সহ ৩৯ জনের বিরুদ্ধে অভিযোগপত্র গ্রহণ করেন।",
+   "en": "After a naraji (no-confidence) petition by the complainant, the court accepted the charge sheet against 39 accused, one more than the police had named, on 25 August 2025",
+   "redacted": "added accused's name replaced by [নাম]",
+   "source_page": "dl/pa2026a.live.html",
+   "verified": "segments-around-redaction:True"
+  },
+  {
+   "id": "P11",
+   "kind": "paraphrase of Bengali source",
+   "loc": "§5 trial ¶ (l.139)",
+   "src": "S-189 Prothom Alo 2026a",
+   "bn": "কড়া নিরাপত্তার মধ্য দিয়ে সকাল পৌনে ১০টার দিকে চিন্ময়সহ এই মামলার ২৩ আসামিকে চট্টগ্রাম কারাগার থেকে আদালতে হাজির করা হয়। মামলার বাকি ১৬ জন পলাতক।",
+   "en": "23 were in custody and 16 absconding",
+   "source_page": "dl/pa2026a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P12",
+   "kind": "paraphrase of Bengali source",
+   "loc": "footnote n5",
+   "src": "S-198 bdnews24 2025a",
+   "bn": "এর আগে ২৯ এপ্রিল হাইকোর্ট তাকে স্থায়ী জামিন দিয়েছিল।",
+   "en": "One Bengali report dates the High Court order 29 April 2025",
+   "source_page": "dl/bdn2025a.live.html",
+   "verified": "exact:True"
+  },
+  {
+   "id": "P13",
+   "kind": "paraphrase of Bengali source",
+   "loc": "footnote n4",
+   "src": "S-076 Tanvi 2024 (BBC Bangla)",
+   "bn": "তবে, প্রাথমিকভাবে বাংলাদেশের কিছু গণমাধ্যমে তাকে সহকারী কৌশুলী হিসেবে উল্লেখ করা হলেও তিনি রাষ্ট্রের আইন কর্মকর্তা ছিলেন না বলে জানান মি. রাজ্জাক।",
+   "en": "Early reports described Alif as an assistant public prosecutor; the general secretary of the Chattogram District Bar told BBC Bangla that he was not a state law officer",
+   "source_page": "dl/bbc2024.live.html",
+   "verified": "exact:True"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "item": "R1 byline জান্নাতুল তানভী → \"Tanvi, Jannatul\"",
+ "bengali_byline_source": {
+  "url": "https://www.bbc.com/bengali/articles/ckglqk5zpyeo",
+  "where": "JSON-LD author.name, page metadata authors, visible byline",
+  "value": "জান্নাতুল তানভী",
+  "checked_utc": "2026-12-22T04:06Z"
+ },
+ "english_renderings_on_bbc": [
+  {
+   "url": "https://www.bbc.com/somali/articles/c1vv9rld674o",
+   "datePublished": "2024-06-13",
+   "byline": "Jannatul Tanvi, Role BBC News Bangla",
+   "fetched_utc": "2026-12-22T04:08:28Z"
+  },
+  {
+   "url": "https://www.bbc.com/afrique/articles/c0wwxy7x3ylo",
+   "datePublished": "2024-06-16",
+   "byline": "Jannatul Tanvi, Role BBC News Bangla",
+   "fetched_utc": "2026-12-22T04:08:29Z"
+  },
+  {
+   "url": "https://www.bbc.com/yoruba/articles/cgxxkkg580po",
+   "datePublished": "2024-06-14",
+   "byline": "Jannatul Tanvi, BBC News Bangla",
+   "source": "search-engine snippet only (not fetched)"
+  },
+  {
+   "url": "https://www.bbc.com/news/articles/cy0wxxx9dg8o",
+   "datePublished": "2025-07-24",
+   "byline": "Jannatul Tanvee, BBC Bangla in Dhaka (with Gavin Butler)",
+   "fetched_utc": "2026-12-22T04:08:28Z"
+  }
+ ],
+ "other_attestations": "Search for \"Jannatul Tanvi\" also returns unrelated private individuals (social media) — ignored.",
+ "verdict": "AGREE. \"Tanvi\" is BBC's own 2024 romanisation (same year as the cited article); BBC English used \"Tanvee\" in July 2025. Both are attested; no change needed. Optional: none."
+}

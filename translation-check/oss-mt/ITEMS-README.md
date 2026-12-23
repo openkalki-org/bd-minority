@@ -1,0 +1,3 @@
+# ITEMS.tsv — Bengali items for the open-source MT check (PRESS, 22 Dec 2026 13:10Z)
+33 items: 3 in-text quotes (Q1–Q3), 9 reference headlines (H1–H9), paraphrase items (P*), context rows. Columns: id, kind, src_id (evidence-log id), source_sentence_bn (verbatim from the hashed snapshot; private individuals' names replaced by [নাম]), snapshot_url (Wayback), live_url, sha256_of_copy_read (as logged in data/evidence-log.tsv), our_english_v07e (the paper's current English rendering or paraphrase).
+Translate source_sentence_bn → English; please return per item: id, system, model id + revision, output, UTC time, decoding params. Scoring vs our_english_v07e is done by PRESS.

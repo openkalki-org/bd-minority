@@ -1,0 +1,7 @@
+{
+  "Helsinki-NLP/opus-mt-bn-en": "098d427088fba65d683639e91742c783cc7c1434",
+  "facebook/nllb-200-distilled-600M": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "ai4bharat/indictrans2-indic-en-dist-200M": "d66a2122ad6d28184f3dc3797b652bd80ae3f65f",
+  "prajdabre/rotary-indictrans2-indic-en-dist-200M": "00213ee82929050694b162123bb26a8dc177cdae",
+  "facebook/m2m100_418M": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
+}
