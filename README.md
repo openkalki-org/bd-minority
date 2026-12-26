@@ -4,7 +4,7 @@ This repository holds everything behind the paper **"Process as Punishment: Sedi
 
 The point of the repository is that you should not have to trust me. Every factual sentence in the paper rests on a claim in a frozen record, every claim rests on named sources, and every source has an archived snapshot and the sha256 hash of the exact copy that was read. The sources were found, read, archived and hashed by AI agents working under my direction (see *Use of AI* below); I set and approved the question and title, decided the open points, read every word of the paper and am responsible for the text. You can follow any sentence back to its evidence and decide for yourself.
 
-> **Status: first release, v1.0 (record v1.6 with addenda v1.7–v1.14).** Repository: [https://github.com/openkalki-org/bd-minority](https://github.com/openkalki-org/bd-minority). Archived release and DOI: [https://doi.org/10.5281/zenodo.25553591](https://doi.org/10.5281/zenodo.25553591) (all versions: [https://doi.org/10.5281/zenodo.25553590](https://doi.org/10.5281/zenodo.25553590)). Preprint: forthcoming on Preprints.org (its DOI is added in release v1.1).
+> **Status: first release, v1.0 (record v1.6 with addenda v1.7–v1.14).** Repository: [https://github.com/openkalki-org/bd-minority](https://github.com/openkalki-org/bd-minority). Archived release and DOI: [https://doi.org/10.5281/zenodo.25553591](https://doi.org/10.5281/zenodo.25553591) (all versions: [https://doi.org/10.5281/zenodo.25553590](https://doi.org/10.5281/zenodo.25553590)). Preprint: submitted to SSRN, 26 December 2026 (link added when posted).
 >
 > **The paper itself is not in this first release.** Preprint servers decline papers already posted elsewhere, so this repository is released ahead of the preprint; the manuscript and the preprint DOI are added in release v1.1. Everything needed to check the paper's claims (record, data, evidence log, reference audit, reviews, translation check, scripts) is here now.
 
@@ -92,13 +92,13 @@ Everything needed to check the paper is here. These files are not, for the reaso
 
 ## Corrections
 
-If you find an error, a broken link, or a claim that its source does not support, please open an issue or write to openkalki@proton.me. Corrections will be logged with a new record version; frozen versions are never edited in place.
+If you find an error, a broken link, or a claim that its source does not support, please open an issue or write to robin@openkalki.org. Corrections will be logged with a new record version; frozen versions are never edited in place.
 
 ## Licence and citation
 
 Text, record and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (`LICENSE`). Scripts: MIT (`LICENSE-CODE`). Quotations from third-party sources remain the property of their owners and are reproduced as short quotations for criticism and verification.
 
-Cite as: Dey, Robin. 2026. "Process as Punishment: Sedition, Abetment Liability and the Detention of Chinmoy Krishna Das in Bangladesh, 2024–2026." Preprint, Preprints.org. Forthcoming.. Data and record: [https://doi.org/10.5281/zenodo.25553590](https://doi.org/10.5281/zenodo.25553590).
+Cite as: Dey, Robin. 2026. "Process as Punishment: Sedition, Abetment Liability and the Detention of Chinmoy Krishna Das in Bangladesh, 2024–2026." Working paper, SSRN (submitted 2026). Data and record: [https://doi.org/10.5281/zenodo.25553590](https://doi.org/10.5281/zenodo.25553590).
 
 ## Licence carve-out
 
